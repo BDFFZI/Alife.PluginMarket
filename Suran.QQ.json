@@ -1,0 +1,67 @@
+{
+  "id": "Suran.QQ",
+  "name": "QQ官方机器人",
+  "author": "苏染",
+  "description": "接 QQ 开放平台的官方机器人：插件自己取 access_token 并按期续期、连 WebSocket 网关收事件，把单聊 / 群聊 / 频道消息按会话形状注入 Alife，回信由模型调用发送工具发出。发送面有文本、markdown、按钮键盘、ARK 卡片、图片 / 视频 / 语音 / 文件、流式分段与撤回；管理面有群资料与成员、禁言、黑名单、加群审批、频道与子频道、菜单面板。群消息支持仅 @ 注入、全部注入、群监听三种策略（唤醒词 / 概率激活 / 缓存批推）。工作台按状态、连接、收信、发送、群监听、语音分页签，带网关状态、每群监听缓存与语音链路自检。需自备 q.qq.com 机器人凭据（AppID / AppSecret），部分能力为白名单 / 内邀。",
+  "tags": [
+    "QQ",
+    "官方机器人",
+    "OpenAPI",
+    "群管理",
+    "频道"
+  ],
+  "source": "https://github.com/Bear-number/Suran.QQ",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": "",
+    "Alife.Function.Speech": "",
+    "Alife.Function.SystemEvent": ""
+  },
+  "environments": {
+    "nuget": {},
+    "pip": {
+      "imageio-ffmpeg": ""
+    }
+  },
+  "releases": {
+    "4.0.0": {
+      "date": "2026-10-23",
+      "note": "首个市场版本：接 QQ 开放平台官方机器人的 OpenAPI（api.bot.qq.com），46 个函数。插件自己取 access_token 并按到期前 180 秒续期、自己连 WebSocket 网关（Hello→IDENTIFY→心跳带 seq→断线先 RESUME、被 4013/4014 这类码连拒三次就停手并说明该关哪个 intents 位），把 QQ 侧收到的单聊/群消息按会话形状注入宿主会话，回信由模型调 QQSend 发出。发送面：文本、markdown、按钮键盘、结构化卡片(ark，模板仅 23/24/37)、图片/视频/语音/文件（整文件与分片上传两条路线自动选）、markdown 内嵌素材图(qqbot-media://)、流式打字机、撤回。管理面：群信息与成员(游标翻页)、机器人群内状态、禁言与全员禁言查询、群黑名单、入群申请与自动审批策略、批量移除、身份通讯录、菜单与指令面板、频道与子频道、分享链接。目标 ID 全是 32 位十六进制 openid，不是 QQ 号也不是群号；官方没有「列出机器人在哪些群」的接口，也拿不到他人 QQ 号。需要自备 q.qq.com 机器人凭据(AppID/AppSecret)；部分能力是白名单/内邀，无权限回 11253 会原样报出。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v4.0.0/Alife.QQOfficial-4.0.0.zip"
+    },
+    "5.0.0": {
+      "date": "2026-10-24",
+      "note": "对齐客户端主版本（Alife 5.0.2），并按 5.0 客户端的插件机制补三处：清单声明 Environments.pip: imageio-ffmpeg，宿主同步插件环境时自动带上一份可用 ffmpeg，转语音不再要求手动装；ffmpeg 查找改为「自带运行时 imageio-ffmpeg → PATH」，可执行文件后缀按平台取；码表新增 11001 / 40011002。另修「语音·silk 编码器」说明里被转义吃掉的路径。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.0.0/Alife.QQOfficial-5.0.0.zip"
+    },
+    "5.5.1": {
+      "date": "2026-11-18",
+      "note": "首个 5.5 版本：QQ 官方机器人收发消息、群与频道管理、发卡片、配菜单面板。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.1/Suran.QQ-5.5.1.zip"
+    },
+    "5.5.6": {
+      "date": "2026-11-18",
+      "note": "常用功能提示词补齐引用回复、按钮、打字机与输入状态、找人 openid、群禁言与入群审批、连接自检入口；完整工具文档仍走隐式加载，不常驻。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.6/Suran.QQ-5.5.6.zip"
+    },
+    "5.5.8": {
+      "date": "2026-11-18",
+      "note": "常用出口提示词补齐：@人要用 atOpenids、被动回复额度（群 5 分钟 5 次 / 单聊 60 分钟 4 次）、流式多段规则、输入状态占额度、附件别再重复识别；群里 @ 人与引用互斥写明。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.8/Suran.QQ-5.5.8.zip"
+    },
+    "5.5.9": {
+      "date": "2026-11-18",
+      "note": "新增「所有者·openid」配置：填了之后所有者的消息在注入时标注「所有者」，主提示词写明所有者身份，敏感操作（踢人 / 拉黑 / 频道改权限）对所有者的 openid 直接放行，不再受敏感操作白名单限制。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.9/Suran.QQ-5.5.9.zip"
+    },
+    "5.5.12": {
+      "date": "2026-11-26",
+      "note": "多角色可各开自己的官方机器人：连接、token、网关、会话与按钮台账不再全进程共用，一个角色重载或停用不影响其他角色；同进程同一个 AppID 开多条连接时，日志提醒可能被平台互踢。改 AppID、密钥、API 地址、代理、超时、重连间隔或 intents，连接自动重建，不用重载角色。文档默认不常驻，模型要完整签名时输出 <QQModule/> 再注入。群消息接收状态改成每个群一张卡：汇总条显示监听数，缓冲要点开才看。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.12/Suran.QQ-5.5.12.zip"
+    },
+    "5.5.26": {
+      "date": "2026-11-28",
+      "note": "设置页与「QQ官方」工作台换成 Breeze 皮肤：卡片分区、编号页签、粉色 / 黑夜一键切换（配置新增「界面主题」）；工作台换新封面（QQ 吉祥物 + 大标题排版）；表单控件改为本地 input / select / textarea / 开关，切主题即时生效，不再依赖 AntDesign 输入组件；收信「读文件内容上限」默认值改为 0（默认不读文本附件内容，只给链接）。",
+      "file": "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.26/Suran.QQ-5.5.26.zip"
+    }
+  }
+}
