@@ -5,8 +5,7 @@
   "description": "AI按策略和当下聊天内容自动附带表情包，支持情绪关键词加权、冷却防刷屏。对AI说「存为xxx」即可保存图片到自定义路径。支持在线搜图（内置 ChineseBQB 索引）与腾讯实时表情一键直发。感谢爱奈丽提供的插件参考",
 
   "dependencies": {
-    "Alife.Function.FunctionCaller": "",
-    "Alife.Function.QChat": ""
+    "Alife.Function.FunctionCaller": ""
   },
 
   "environments": {
@@ -68,6 +67,11 @@
       "date": "2026-11-01",
       "note": "适配 Alife 5.x：① 升级到 Alife 5.0 及以上后插件恢复正常工作，配置面板与各项功能都能用；② 修复在 QQ 里聊天时自动发图完全不触发（既不判断概率也不发图）的问题；③ 同时开启 BQB 在线搜图与腾讯实时表情时，AI 能同时用上这两种来源，此前只会认其中一种；④ 存图达到阈值自动刷新表情包列表后，其余使用说明不再丢失。注意：需要 Alife.Client ≥ 5.0.0。",
       "file": "https://github.com/L134283/Alife-QQEmoji/releases/download/QQEmoji-v5.0.0/Alife.Plugin.QQEmoji.zip"
+    },
+    "5.1.0": {
+      "date": "2026-11-29",
+      "note": "发图通道大改：① 不再把 QChat 写成硬依赖，只装 QQ 官方机器人的用户也能装上并使用（此前会编译报错、装不上）；② 新增 <SendEmoji> 发图，AI 只说发哪张，插件自动按已装插件挑通道（QChat 的 QImage / 官方机器人的 QQSendMedia），type/targetid 可留空直接发当前会话；③ 入站附带目标解析支持官方机器人的 [QQ官方群聊消息(openid,群名)] / [QQ官方私聊消息(openid)]，targetid 放宽到 openid；④ 图片路径先本地校验，发不出去会明确说明原因而不是报错。注意：需要 Alife.Client ≥ 5.0.0。",
+      "file": "https://github.com/L134283/Alife-QQEmoji/releases/download/QQEmoji-v5.1.0/Alife.Plugin.QQEmoji.zip"
     }
   }
 }

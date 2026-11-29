@@ -9,10 +9,21 @@
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
+    "Alife.Function.ChatWindow": "",
     "Alife.Function.FunctionCaller": "",
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.3.0": {
+      "date": "2026-11-29 23:58:01",
+      "note": "feat: 新增桌宠窗口内聊天记录悬浮面板，悬停时钟图标显示、移开自动收起、滚轮翻阅。\nfeat: 锁定鼠标穿透状态下同样支持悬浮查看聊天记录。\nperf: 面板关闭时不推送消息更新，打开时同步完整历史。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.0.zip"
+    },
+    "5.2.1": {
+      "date": "2026-11-29 18:05:27",
+      "note": "fix: 统一渲染精度配置字段为 RenderScale，并恢复 Android 默认 1.0 倍 / 30 FPS、Windows 默认 2.0 倍 / 60 FPS。\n配置保存后即时应用，窗口缩放时画布分辨率继续按设定倍数跟随。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.2.1.zip"
+    },
     "5.2.0": {
       "date": "2026-11-29 07:09:34",
       "note": "fix: 修复桌宠停止说话后口型未归零、一直无法自动闭嘴的问题。\nfeat: 新增渲染精度倍数配置，可调整 Live2D 画布分辨率。\nfeat: 新增帧率上限配置，Android 默认 24 FPS、渲染精度 0.8；Windows 默认 60 FPS、渲染精度 1.5。\n配置保存后即时应用，窗口缩放时画布分辨率会继续按设定倍数跟随。",

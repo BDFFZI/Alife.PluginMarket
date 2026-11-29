@@ -17,7 +17,7 @@
   "releases": {
     "5.2.0": {
       "date": "2026-11-28 23:19:22",
-      "note": "feat: 增加投降功能，人类玩家可在对局中投降，AI 可使用 <XiangqiSurrender/> 认输\nfix: 精简复用象棋提示词，后续回合减少约 34% 字符开销",
+      "note": "feat: 增加投降功能，人类玩家可在对局中投降，AI 可使用 <XiangqiSurrender/> 认输\nfix: 精简并复用象棋提示词，减少约 17% 首回合字符开销、约 34% 后续回合字符开销\nfix: 后续回合不再重复发送对方棋子清单，并删除棋盘底部重复列坐标",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Xiangqi/5.2.0.zip"
     },
     "5.1.0": {
