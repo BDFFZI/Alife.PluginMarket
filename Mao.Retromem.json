@@ -29,6 +29,11 @@
       "date": "2026-11-28",
       "note": "作者分类统一为 chickensoup；修复多角色并发唤醒解压冲突、后端启停并发重入与销毁遗留进程、自动召回超时释放竞态及设置页卸载刷新异常；同步优化插件描述与使用说明。",
       "file": "https://github.com/chickensoupwhite/Alife-Retromem/releases/download/v5.2.1/Retromem-5.2.1.zip"
+    },
+    "5.2.2": {
+      "date": "2026-11-30",
+      "note": "默认模块分类统一大写为 ChickenSoup（与系列插件归并显示，不影响存量角色配置）；优化设置页打开即刻异步探测后端运行状态，不再干等 3 秒才亮起「打开记忆工作台」按钮。",
+      "file": "https://github.com/chickensoupwhite/Alife-Retromem/releases/download/v5.2.2/Retromem-5.2.2.zip"
     }
   }
 }
