@@ -1,0 +1,20 @@
+{
+  "id": "Alife.Function.ChatWindow",
+  "name": "聊天窗口",
+  "author": "Alife官方",
+  "description": "独立聊天窗口插件，提供聊天消息统计、输入与错误展示，供其他插件复用。",
+  "tags": [
+    "官方",
+    "聊天"
+  ],
+  "platforms": ["Windows", "Android"],
+  "source": "https://github.com/BDFFZI/Alife",
+  "dependencies": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-11-29 23:55:56",
+      "note": "feat: 新增独立聊天窗口插件，抽取聊天消息统计与错误展示，供其他插件复用。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/1.0.0.zip"
+    }
+  }
+}
