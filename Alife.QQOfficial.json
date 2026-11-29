@@ -61,6 +61,11 @@
             "date":  "2026-11-28",
             "note":  "设置页与「QQ官方」工作台换成 Breeze 皮肤：卡片分区、编号页签、粉色 / 黑夜一键切换（配置新增「界面主题」）；工作台换新封面；表单控件改为本地 input / select / textarea / 开关，切主题即时生效，不再依赖 AntDesign 输入组件；收信「读文件内容上限」默认值改为 0，默认不读文本附件内容、只给链接。",
             "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.26/Suran.QQ-5.5.26.zip"
+        },
+        "5.5.36":  {
+            "date":  "2026-11-29",
+            "note":  "工作台加开场动画：遮罩 + 跳过按钮、右侧肖像卡，标语 EVERY EVENT FINDS YOU.；hero 高度恢复 430–486px，原先被紧凑样式压到 236px、字放大后底部按钮被裁。新增「发送·发出回执」开关（默认关），开则每次发出都在会话里回一句「已发出」，文本、markdown、按钮、图片、视频、语音、卡片、流式分片、输入状态都算。常用功能提示词补 markdown 与按钮写法：markdown 走 markdown 属性、按钮走 buttonsJson、二维数组每行 ≤5 个最多 5 行。",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.36/Suran.QQ-5.5.36.zip"
         }
     }
 }
