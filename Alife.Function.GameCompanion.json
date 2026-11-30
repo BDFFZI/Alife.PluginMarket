@@ -7,7 +7,8 @@
     "游戏陪玩",
     "视觉采集",
     "音频采集",
-    "OCR"
+    "OCR",
+    "官方"
   ],
   "platforms": ["Windows"],
   "source": "https://github.com/BDFFZI/Alife.OfficialPluginStorage",
