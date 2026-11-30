@@ -131,7 +131,7 @@ jobs:
                 continue;
               await github.graphql(`
                 mutation ($discussionId: ID!) {
-                  deleteDiscussion(input: { discussionId: $discussionId }) {
+                    deleteDiscussion(input: { id: $discussionId }) {
                     discussion { id }
                   }
                 }`, { discussionId: discussion.id });
