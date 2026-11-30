@@ -9,11 +9,15 @@
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.ChatWindow": "",
     "Alife.Function.FunctionCaller": "",
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.3.1": {
+      "date": "2026-11-30 12:28:22",
+      "note": "fix: 撤回 5.3.0 中误发布的桌宠聊天记录功能，恢复 5.2.1 的桌宠行为。\nfix: 移除桌宠对 Alife.Function.ChatWindow 的依赖。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.1.zip"
+    },
     "5.3.0": {
       "date": "2026-11-29 23:58:01",
       "note": "feat: 新增桌宠窗口内聊天记录悬浮面板，悬停时钟图标显示、移开自动收起、滚轮翻阅。\nfeat: 锁定鼠标穿透状态下同样支持悬浮查看聊天记录。\nperf: 面板关闭时不推送消息更新，打开时同步完整历史。",
