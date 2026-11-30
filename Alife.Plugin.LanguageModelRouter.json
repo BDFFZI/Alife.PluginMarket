@@ -146,6 +146,20 @@
       "date": "2026-11-16",
       "note": "①修掉桌面端（含桌宠输入框）/重新生成、/删除最新一轮对话 偶尔没反应：消息里夹带的时间戳、来源标记、系统推送不再影响命令识别（命令仍需单独成行）；②修掉 QQ 看图偶发卡死：看图不再卡住对话和桌宠，图片链接与模型请求都有超时兜底，同一张图会复用本地缓存、失败过的链接会短暂停止重试；③新增「看图/内容下载超时」「带媒体请求超时」「同链接缓存复用」「失败后暂停重试」四个可调项，位置在面板「多模态 → 多模态进阶」。注意：需 Alife 5.x",
       "file": "https://github.com/L134283/Alife.Plugin.LanguageModelRouter/releases/download/LanguageModelRouter-v5.0.2/Alife.Plugin.LanguageModelRouter.zip"
+    },
+    "5.0.3": {
+      "date": "2026-11-30",
+      "note": "新增「媒体保留轮数」（每组独立）：图片/视频/音频看过后还会保留几轮由每组自己决定，到点自动从上下文移除（常驻图片同样受限），不再一张图永久占着上下文、越聊越贵。①位置：每组渠道卡片「能力」→「媒体保留轮数」（0~50），0 = 只发当轮（旧行为）；②AI 顺手看一眼、没要求常驻的图，也会按这个轮数保留后再消失；③系统提示词会同步告知 AI 上限，避免它凭旧图编细节。注意：需 Alife 5.x",
+      "file": "https://github.com/L134283/Alife.Plugin.LanguageModelRouter/releases/download/LanguageModelRouter-v5.0.3/Alife.Plugin.LanguageModelRouter.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.TokenStatistics": ""
+      },
+      "environments": {
+        "nuget": {
+          "System.Security.Cryptography.ProtectedData": ">=9.0.0"
+        }
+      }
     }
   }
 }
