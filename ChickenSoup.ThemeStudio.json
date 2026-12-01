@@ -34,6 +34,11 @@
    "date": "2026-11-29",
    "note": "插件市场安装加固与动效修复：为所有插件安装、升级、重装、切换版本、卸载、环境同步与重编译操作增加前后端串行互斥锁与按钮忙碌锁定提示，防止连点并发或误重启导致大插件目录被清空；修复详情页评论异步回刷重置安装按钮状态的问题；批量升级包含主题工坊自身时自动排在末尾；安装完成后校验目标目录非空避免静默假成功；修复开启减弱动态过渡后思考节拍器及循环动效过快的问题。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.3/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.4": {
+   "date": "2026-12-01",
+   "note": "修复了未安装官方聊天窗口时的兼容问题。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.4/ThemeStudio-1.0.4-20261201.zip"
   }
  }
 }
