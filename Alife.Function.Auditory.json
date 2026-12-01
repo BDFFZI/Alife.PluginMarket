@@ -14,6 +14,11 @@
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.1.3": {
+      "date": "2026-12-1 13:20:38",
+      "note": "fix: 更新录音机接口，方便第三方使用。\nfix: 修复连续往边缘拖拽后，无法立即回拖的问题。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory/5.1.3.zip"
+    },
     "5.1.2": {
       "date": "2026-11-18 21:53:52",
       "note": "fix: 减少语音识别内容的附加提示词",

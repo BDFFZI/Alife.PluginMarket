@@ -1,17 +1,23 @@
 {
   "id": "Alife.Function.VirtualWorld",
-  "name": "世界背景",
+  "name": "世界群聊",
   "author": "Alife官方",
-  "description": "定义运行时环境的基础世界设定、物理法则和全局公告。提供角色间通信(Call)和物品交换(Give)。",
+  "description": "定义运行时环境的基础世界设定、物理法则和全局公告。提供世界群聊、角色间通信(Call)和物品交换(Give)。",
   "tags": [
     "官方"
   ],
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
+    "Alife.Function.Auditory": "",
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-1 13:20:38",
+      "note": "feat: 增加独立悬浮窗口功能，方便在不开客户端的情况下使用以及轻量级长显。\nfeat: 增加语音输入功能（长按识别一段时间，点击则开关识别）。\nfix: 改名为世界群聊。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.VirtualWorld/5.1.0.zip"
+    },
     "5.0.1": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 世界群聊改为声明式侧栏入口（SideBarItem），不再占用全局界面插槽\nfix: 模块分类由「生活环境」调整为「运行环境」",
