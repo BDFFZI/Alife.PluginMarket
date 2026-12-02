@@ -13,6 +13,11 @@
     "Alife.Function.Auditory": ""
   },
   "releases": {
+    "1.1.1": {
+      "date": "2026-12-2 19:35:22",
+      "note": "fix: 修复 Android 对话框卡死问题。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/1.1.1.zip"
+    },
     "1.1.0": {
       "date": "2026-12-1 13:20:38",
       "note": "feat: 增加独立悬浮窗口功能，方便在不开客户端的情况下使用以及轻量级长显。\nfeat: 增加语音转文本功能。",
