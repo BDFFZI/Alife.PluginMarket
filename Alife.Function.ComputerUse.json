@@ -1,6 +1,6 @@
 {
   "id": "Alife.Function.ComputerUse",
-  "name": "电脑使用",
+  "name": "键鼠操作",
   "author": "Alife官方",
   "description": "让 AI 查看屏幕并操作鼠标键盘，支持 Windows 与 Android。",
   "tags": [
