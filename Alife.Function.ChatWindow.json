@@ -13,6 +13,11 @@
     "Alife.Function.Auditory": ""
   },
   "releases": {
+    "1.1.3": {
+      "date": "2026-12-2 23:26:20",
+      "note": "fix: 悬浮聊天窗口的历史区除消息气泡外也支持拖动窗口，消息气泡仍用于滚动。\nfix: 增加拖动光标和指针捕获释放处理，改善连续拖拽体验。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/1.1.3.zip"
+    },
     "1.1.2": {
       "date": "2026-12-2 20:53:49",
       "note": "fix: 聊天行为脚本改由插件自带，不再依赖客户端静态资源。\nfix: 上传、语音等工具追加文本后，发送按钮直接读取输入框内容，避免发送空消息。\nfix: 输入工具与发送按钮改为上下布局，避免窄窗口下挤压。\nfix: 程序写入或清空输入框时不再抢焦点、弹键盘。",

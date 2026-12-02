@@ -13,6 +13,11 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.2": {
+      "date": "2026-12-2 23:26:20",
+      "note": "fix: 悬浮聊天窗口的历史区除消息气泡外也支持拖动窗口，消息气泡仍用于滚动。\nfix: 增加拖动光标和指针捕获释放处理，改善连续拖拽体验。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.VirtualWorld/5.1.2.zip"
+    },
     "5.1.1": {
       "date": "2026-12-2 20:53:49",
       "note": "fix: 聊天行为脚本改由插件自行分发和注入，不再依赖客户端静态资源。\nfix: 统一“广播”“私聊”消息标记，便于角色识别消息来源。",
