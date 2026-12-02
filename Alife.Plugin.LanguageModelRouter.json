@@ -160,6 +160,20 @@
           "System.Security.Cryptography.ProtectedData": ">=9.0.0"
         }
       }
+    },
+    "5.0.4": {
+      "date": "2026-12-02",
+      "note": "①新增「群聊消息免打扰」：和 AI 说「关闭所有群聊信息接收」「关闭 123456 群聊信息接收」即可不再接收群消息，私聊不受影响；也可用指令 /关闭群聊信息接收、/关闭群聊信息接收<群号>、/开启群聊信息接收[<群号>]（在「启用自定义命令」里，QQ 环境只认主人），面板「群聊消息免打扰」里有总开关；②修复「图片只保留几轮」看起来不生效：图片到期后 AI 会拿聊天记录里的旧链接把它重新加载回来，现在到期的图片会明确标为已移除，且不再自动重新加载（用户重新发送的除外）；③放宽桌面端指令识别，/重新生成 等指令前后带说明文字时也能认出。注意：需 Alife 5.x",
+      "file": "https://github.com/L134283/Alife.Plugin.LanguageModelRouter/releases/download/LanguageModelRouter-v5.0.4/Alife.Plugin.LanguageModelRouter.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.TokenStatistics": ""
+      },
+      "environments": {
+        "nuget": {
+          "System.Security.Cryptography.ProtectedData": ">=9.0.0"
+        }
+      }
     }
   }
 }
