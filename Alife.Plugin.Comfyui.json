@@ -134,6 +134,11 @@
       "date": "2026-11-15",
       "note": "①配置面板说明更清楚：生图后端直接写明工作流模式适合简单工作流、小白易上手，复杂或包含较多第三方节点的工作流建议用 APP-MCP 模板模式（兼容性好，但首次使用相对复杂且需下载第三方 ComfyUI 插件）；②画风预设补上依赖说明：需先安装第三方节点 ZML 强力 LoRA 加载器（附仓库链接），模板模式还需让 agent 修改模板把 lora_loader_data 设为输入（ComfyUI 里无法手动选中）；③APP-MCP 安装教程精简为 5 步，补两张操作示意图，并说明新版 ComfyUI 创建模板弹窗点不动时按一下 Esc 即可继续；④APP-MCP 模板设置去掉「模板默认参数」输入框。建议 Alife.Client ≥ 5.2.1",
       "file": "https://github.com/L134283/Alife-Comfyui/releases/download/Comfyui-v5.1.1/Alife.Plugin.Comfyui.zip"
+    },
+    "5.1.2": {
+      "date": "2026-12-04",
+      "note": "①APP-MCP 模板模式下，AI 可以按模板名查询该模板有哪些可填的输入（名称、类型、默认值），不再只能看到默认模板；②画风预设按所属模板分组提供给 AI，AI 能知道哪个画风要搭配哪个模板，选错模板时会直接提示应使用的模板；③AI 填了模板里不存在的输入时会收到提醒，并列出该模板可填的输入；④精简给 AI 的功能说明，去掉重复和无效的内容。建议 Alife.Client ≥ 5.2.1",
+      "file": "https://github.com/L134283/Alife-Comfyui/releases/download/Comfyui-v5.1.2/Alife.Plugin.Comfyui.zip"
     }
   }
 }
