@@ -17,6 +17,11 @@
       "date": "2026-10-12",
       "note": "初始版本：键鼠空闲检测，状态切换时上报。",
       "file": "https://github.com/chickensoupwhite/Alife-IdleWatch/releases/download/v1.0.0/Bismarck.IdleWatch-1.0.0.zip"
+    },
+    "1.1.0": {
+      "date": "2026-12-07",
+      "note": "修复回屏判定漏检与主动查询失效：改用系统最后输入时间戳 dwTime 精确判定回屏，彻底解决 5 秒轮询下 idle < 1 漏检导致离屏状态卡死的问题；回屏上报附带离屏总时长，离屏/回屏与主动查询均附带当前前台窗口标题以减少看视频误判；修复 GetIdleSeconds 未调用 interactor.Poke 导致角色拿不到结果的问题，并改为显式文档注册。",
+      "file": "https://github.com/chickensoupwhite/Alife-IdleWatch/releases/download/v1.1.0/Bismarck.IdleWatch-1.1.0.zip"
     }
   }
 }
