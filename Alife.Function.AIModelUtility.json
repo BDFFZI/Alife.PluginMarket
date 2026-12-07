@@ -14,6 +14,11 @@
     }
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-7 16:24:39",
+      "note": "feat: 增加音频文件解码功能，供多个插件复用。\nfeat: 模型下载增加进度日志，并使用多线程下载提高速度。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.AIModelUtility/5.1.0.zip"
+    },
     "5.0.1": {
       "date": "2026-10-24 19:19:47",
       "note": "refactor: 移除 ISpeechModel/IVisionModel/IAuditoryModel，模型接口迁移到对应插件",

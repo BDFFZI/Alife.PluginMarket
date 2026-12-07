@@ -13,8 +13,10 @@
   "platforms": ["Windows"],
   "source": "https://github.com/BDFFZI/Alife.OfficialPluginStorage",
   "dependencies": {
+    "Alife.Function.AIModelUtility": "",
     "Alife.Function.FunctionCaller": "",
     "Alife.Function.Auditory": "",
+    "Alife.Function.Speech": ">=5.1.0",
     "Alife.Function.Vision": "",
     "Alife.Function.MessageFilter": ""
   },
@@ -25,6 +27,11 @@
     }
   },
   "releases": {
+    "5.0.4": {
+      "date": "2026-12-7 16:24:39",
+      "note": "fix: 改用新的语音服务接口。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.GameCompanion/5.0.4.zip"
+    },
     "5.0.3": {
       "date": "2026-12-1 13:20:38",
       "note": "fix: 更新使用新的录音接口。\nfix: 修复连续往边缘拖拽后，无法立即回拖的问题。\nfix: 修复悬浮球周围有阴影的问题。",

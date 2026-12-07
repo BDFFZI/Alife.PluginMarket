@@ -16,6 +16,11 @@
     "Alife.Function.Language.OpenAI": ""
   },
   "releases": {
+    "5.0.1": {
+      "date": "2026-12-7 16:24:39",
+      "note": "fix: 移除 Windows 端遗留调试代码。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ComputerUse/5.0.1.zip"
+    },
     "5.0.0": {
       "date": "2026-12-2 20:53:49",
       "note": "feat: 新增电脑使用插件，支持 Windows 与 Android。\nfeat: 提供屏幕观察、窗口列表与切换、鼠标点击/拖拽/滚轮、按键和文本输入。\nfeat: 操作后自动截图并用标记显示点击或拖拽位置，同时提示焦点窗口和遮挡风险。",

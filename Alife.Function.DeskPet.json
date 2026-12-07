@@ -10,9 +10,15 @@
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.FunctionCaller": "",
-    "Alife.Function.MessageFilter": ""
+    "Alife.Function.MessageFilter": "",
+    "Alife.Function.Speech": ">=5.1.0"
   },
   "releases": {
+    "5.3.3": {
+      "date": "2026-12-7 16:24:39",
+      "note": "fix: 改用新的语音服务接口。\nfix: 修复真实口型功能丢失。\nfix: 默认关闭输入框。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.3.zip"
+    },
     "5.3.2": {
       "date": "2026-12-1 13:20:38",
       "note": "fix: 修复连续往边缘拖拽后，无法立即回拖的问题。",

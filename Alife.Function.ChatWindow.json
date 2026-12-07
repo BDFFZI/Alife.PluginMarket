@@ -10,9 +10,14 @@
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.Auditory": ""
+    "Alife.Function.Auditory": ">=5.2.0"
   },
   "releases": {
+    "1.1.4": {
+      "date": "2026-12-7 16:24:39",
+      "note": "fix: 语音识别结果放入输入框而不直接发送。\nfeat: 增加对话思考内容流显示。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/1.1.4.zip"
+    },
     "1.1.3": {
       "date": "2026-12-2 23:26:20",
       "note": "fix: 悬浮聊天窗口的历史区除消息气泡外也支持拖动窗口，消息气泡仍用于滚动。\nfix: 增加拖动光标和指针捕获释放处理，改善连续拖拽体验。",

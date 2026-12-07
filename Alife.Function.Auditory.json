@@ -10,10 +10,17 @@
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
+    "Alife.Function.AIModelUtility": "",
     "Alife.Function.FunctionCaller": "",
-    "Alife.Function.MessageFilter": ""
+    "Alife.Function.MessageFilter": "",
+    "Alife.Function.Speech": ">=5.1.0"
   },
   "releases": {
+    "5.2.0": {
+      "date": "2026-12-7 16:24:39",
+      "note": "fix: 优化回声消除问题。\nfeat: 增加唤醒词打开麦克风和定时关闭功能。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory/5.2.0.zip"
+    },
     "5.1.3": {
       "date": "2026-12-1 13:20:38",
       "note": "fix: 更新录音机接口，方便第三方使用。\nfix: 修复连续往边缘拖拽后，无法立即回拖的问题。",
