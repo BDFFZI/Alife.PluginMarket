@@ -39,6 +39,11 @@
    "date": "2026-12-01",
    "note": "修复了未安装官方聊天窗口时的兼容问题。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.4/ThemeStudio-1.0.4-20261201.zip"
+  },
+  "1.0.5": {
+   "date": "2026-12-05",
+   "note": "第三方悬浮挂件角色路由联动修复：在主题工坊打开及切换角色时同步更新底层页面的 /agent/{角色名} 路由并触发 TokenStats 挂件刷新，修复切换不同角色界面时 Token 用量小圆环始终停留在初始角色的问题；关闭或退出主题工坊时自动还原原生页面路由。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.5/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
