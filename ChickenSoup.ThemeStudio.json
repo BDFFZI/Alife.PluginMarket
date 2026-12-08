@@ -49,6 +49,11 @@
    "date": "2026-12-08",
    "note": "新版 Alife 宿主兼容性与原生弹窗适配：修复新版 Alife.Client 将 CharacterMenu / CharacterMenuAttribute 迁移至新命名空间导致的编译加载失败，同时向下兼容旧版 Alife 宿主；全量兼容宿主自动弹出的原生 Ant Design 弹窗（如「一键升级」、确认框等），统一抬升层级并自动适配玫瑰浅 / 月光深 / 清白三套主题配色。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.6/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.7": {
+   "date": "2026-12-08",
+   "note": "流式对话交互锁死与卡顿根治：将后端流式消息推送改为 80ms 定时合帧并在后台线程组装快照，彻底释放 Blazor 主线程与 JSInterop 通道；前端流式增量帧仅更新消息列表与忙碌状态，不再在角色说话期间高频重绘角色列表、模块开关、历史记录及扫描全页 DOM；为对话设置读取增加基于文件修改时间的内存缓存，消除流式期间重复读盘。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.7/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
