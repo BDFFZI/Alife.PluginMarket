@@ -103,6 +103,18 @@
           "OpenCvSharp4.runtime.win": "==4.13.0.20260627"
         }
       }
+    },
+    "5.51": {
+      "date": "2026-12-08T13:58:00",
+      "note": "【小更 5.51】修复声音识别不到的问题：\n1. 主峰值检测改为遍历所有活动音频输出端点取最大峰值，解决蓝牙耳机休眠、端点切换导致的长期判无声；\n2. 主峰值不达标时追加进程级音频会话兜底扫描，低音量场景也能正确识别有声。",
+      "file": "https://github.com/AmanOvOqp/Alife.BlackBoxSuite/releases/download/v5.51/BlackBoxSuite_v5.51.zip",
+      "dependencies": null,
+      "environments": {
+        "nuget": {
+          "OpenCvSharp4": "==4.13.0.20260627",
+          "OpenCvSharp4.runtime.win": "==4.13.0.20260627"
+        }
+      }
     }
   }
 }
