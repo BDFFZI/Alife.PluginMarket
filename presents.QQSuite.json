@@ -75,8 +75,8 @@
       "environments": null
     },
     "5.2.8": {
-      "date": "2026-12-04T14:35:42",
-      "note": "适配官方语音识别 Auditory 5.1.3 / SenseVoice 5.0.3 新接口；公开版 Observe 改回官方 Poke；清理本机隐私数据。",
+      "date": "2026-12-08",
+      "note": "适配官方 SystemEvent 插件更新（ResetTimer→ResetScheduledWake）；修复容器并发——套件补建与 QQ 自动重连改为独立任务并经框架 containerLock 串行，避免 Collection was modified 拖垮更新循环导致报点停/QQ 掉线；公开版只使用官方 Interactor.Poke，不依赖定制 Observe。",
       "file": "https://github.com/presents0721/presents.QQSuite/releases/download/presents.QQSuite-v5.2.8/presents.QQSuite-5.2.8.zip",
       "dependencies": null,
       "environments": null
