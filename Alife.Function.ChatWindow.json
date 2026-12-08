@@ -2,7 +2,7 @@
   "id": "Alife.Function.ChatWindow",
   "name": "聊天窗口",
   "author": "Alife官方",
-  "description": "独立聊天窗口插件，提供聊天消息统计、输入与错误展示，供其他插件复用。",
+  "description": "为角色提供独立桌面对话浮窗、聊天记录、窗口拖动、语音输入和文件上传工具；主对话看板由客户端内置。",
   "tags": [
     "官方",
     "聊天"
@@ -13,6 +13,11 @@
     "Alife.Function.Auditory": ">=5.2.0"
   },
   "releases": {
+    "5.0.0": {
+      "date": "2026-12-8 09:48:39",
+      "note": "feat: 由原聊天窗口插件承接角色对话浮窗能力\nfeat: 保留独立浮窗、聊天记录、窗口拖动与位置保存\nfeat: 为客户端对话输入框提供语音输入和文件上传工具\nfix: 统一插件 ID 与命名空间为 Alife.Function.ChatWindow",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/5.0.0.zip"
+    },
     "1.1.4": {
       "date": "2026-12-7 16:24:39",
       "note": "fix: 语音识别结果放入输入框而不直接发送。\nfeat: 增加对话思考内容流显示。",
