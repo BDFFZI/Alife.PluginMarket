@@ -14,6 +14,11 @@
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.0.5": {
+      "date": "2026-12-8 09:12:58",
+      "note": "feat: 新增待办空闲提醒间隔、倒计时和自动提醒\nfix: 统一待办函数名称，并在聊天结束后重置空闲计时",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Todo/5.0.5.zip"
+    },
     "5.0.1": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",

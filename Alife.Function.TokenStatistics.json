@@ -13,6 +13,11 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.2": {
+      "date": "2026-12-8 09:12:58",
+      "note": "fix: 调整模块分类为客户端增强",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TokenStatistics/5.1.2.zip"
+    },
     "5.1.1": {
       "date": "2026-12-7 16:24:39",
       "note": "fix: 优化加载速度并增加进度条。",

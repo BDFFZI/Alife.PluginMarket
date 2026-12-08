@@ -12,6 +12,11 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.2.0": {
+      "date": "2026-12-8 09:12:58",
+      "note": "feat: 新增离开/返回、大幅操作和在场周期唤醒事件\nfeat: 计划唤醒改为阶梯间隔，支持独立开关和提示词配置\nfeat: 界面增加各事件状态与倒计时\nfix: 计划唤醒重置接口统一为 ResetScheduledWake",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.SystemEvent/5.2.0.zip"
+    },
     "5.0.6": {
       "date": "2026-11-22 16:28:08",
       "note": "fix: 让 AI 道别时保持系统功能正常",

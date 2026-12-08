@@ -16,6 +16,11 @@
     "Alife.Function.SystemEvent": ""
   },
   "releases": {
+    "5.0.3": {
+      "date": "2026-12-8 09:12:58",
+      "note": "fix: 适配 SystemEvent 新的计划唤醒重置接口",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.3.zip"
+    },
     "5.0.2": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",

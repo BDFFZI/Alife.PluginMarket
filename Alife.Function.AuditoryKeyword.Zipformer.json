@@ -21,6 +21,11 @@
     }
   },
   "releases": {
+    "5.0.1": {
+      "date": "2026-12-8 09:12:58",
+      "note": "fix: 模块名称由 Zipformer关键词唤醒改为 Zipformer关键词识别",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.AuditoryKeyword.Zipformer/5.0.1.zip"
+    },
     "5.0.0": {
       "date": "2026-12-7 16:24:39",
       "note": "feat: 新增基于 Zipformer 的本地语音唤醒词识别模型。",
