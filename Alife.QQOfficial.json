@@ -66,6 +66,11 @@
             "date":  "2026-11-29",
             "note":  "工作台加开场动画：遮罩 + 跳过按钮、右侧肖像卡，标语 EVERY EVENT FINDS YOU.；hero 高度恢复 430–486px，原先被紧凑样式压到 236px、字放大后底部按钮被裁。新增「发送·发出回执」开关（默认关），开则每次发出都在会话里回一句「已发出」，文本、markdown、按钮、图片、视频、语音、卡片、流式分片、输入状态都算。常用功能提示词补 markdown 与按钮写法：markdown 走 markdown 属性、按钮走 buttonsJson、二维数组每行 ≤5 个最多 5 行。",
             "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.36/Suran.QQ-5.5.36.zip"
+        },
+        "5.5.37":  {
+            "date":  "2026-12-10",
+            "note":  "工具文档分两册：<QQModule/> 只留日常（发消息、媒体、语音、按钮、流式、撤回、找人、身份、分享、markdown 素材、查群），群管理、入群审批、频道、面板菜单、未封装的端点走 <QQManage/>；「功能文档常驻」只常驻第一册，管理册始终按需注入。流式消息与输入状态挂到真实 msg_id：msgId 留空或填 last 就换成会话里最近收到的那条。设置页与工作台换新封面版式。收信附件说明改成按配置口径。适配宿主改名 ResetTimer 为 ResetScheduledWake。",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.37/Suran.QQ-5.5.37.zip"
         }
     }
 }
