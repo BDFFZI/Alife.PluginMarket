@@ -10,9 +10,11 @@
         "群管理",
         "富媒体"
     ],
-    "source":  "https://github.com/Bear-number/Alife.QQOfficial",
+    "source":  "https://github.com/Bear-number/Suran.QQ",
     "dependencies":  {
-        "Alife.Function.FunctionCaller":  ""
+        "Alife.Function.FunctionCaller":  "",
+        "Alife.Function.Speech":  "",
+        "Alife.Function.SystemEvent":  ""
     },
     "environments":  {
         "pip":  {
@@ -40,6 +42,11 @@
             "note":  "常用出口提示词补齐引用回复、按钮、打字机与输入状态、找人 openid、群禁言与入群审批、连接自检；完整文档仍按需加载。",
             "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.6/Suran.QQ-5.5.6.zip"
         },
+        "5.5.8":  {
+            "date":  "2026-11-18",
+            "note":  "常用出口提示词补齐：@ 人走 atOpenids；被动回复额度（群 5 分钟 5 次 / 单聊 60 分钟 4 次）、流式多段规则、输入状态也占额度、附件别再重复识别；群里 @ 人与引用互斥写明。",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.8/Suran.QQ-5.5.8.zip"
+        },
         "5.5.9":  {
             "date":  "2026-11-18",
             "note":  "新增「主人·openid」配置：主人的消息注入时标注「主人」，主提示词写明主人身份，敏感操作（踢人/拉黑/频道改权限）对主人直接放行。",
@@ -49,6 +56,21 @@
             "date":  "2026-11-26",
             "note":  "多角色各开自己的官方机器人；改配置自动重建连接；文档按需注入；群状态每群一张卡；措辞改为「所有者」",
             "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.12/Suran.QQ-5.5.12.zip"
+        },
+        "5.5.26":  {
+            "date":  "2026-11-28",
+            "note":  "设置页与「QQ官方」工作台换成 Breeze 皮肤：卡片分区、编号页签、粉色 / 黑夜一键切换（配置新增「界面主题」）；工作台换新封面；表单控件改为本地 input / select / textarea / 开关，切主题即时生效，不再依赖 AntDesign 输入组件；收信「读文件内容上限」默认值改为 0，默认不读文本附件内容、只给链接。",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.26/Suran.QQ-5.5.26.zip"
+        },
+        "5.5.36":  {
+            "date":  "2026-11-29",
+            "note":  "工作台加开场动画：遮罩 + 跳过按钮、右侧肖像卡，标语 EVERY EVENT FINDS YOU.；hero 高度恢复 430–486px，原先被紧凑样式压到 236px、字放大后底部按钮被裁。新增「发送·发出回执」开关（默认关），开则每次发出都在会话里回一句「已发出」，文本、markdown、按钮、图片、视频、语音、卡片、流式分片、输入状态都算。常用功能提示词补 markdown 与按钮写法：markdown 走 markdown 属性、按钮走 buttonsJson、二维数组每行 ≤5 个最多 5 行。",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.36/Suran.QQ-5.5.36.zip"
+        },
+        "5.5.37":  {
+            "date":  "2026-12-10",
+            "note":  "工具文档分两册：<QQModule/> 只留日常（发消息、媒体、语音、按钮、流式、撤回、找人、身份、分享、markdown 素材、查群），群管理、入群审批、频道、面板菜单、未封装的端点走 <QQManage/>；「功能文档常驻」只常驻第一册，管理册始终按需注入。流式消息与输入状态挂到真实 msg_id：msgId 留空或填 last 就换成会话里最近收到的那条。设置页与工作台换新封面版式。收信附件说明改成按配置口径。适配宿主改名 ResetTimer 为 ResetScheduledWake。",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.37/Suran.QQ-5.5.37.zip"
         }
     }
 }
