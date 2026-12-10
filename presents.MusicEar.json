@@ -1,0 +1,21 @@
+{
+  "id": "presents.MusicEar",
+  "name": "音乐听觉",
+  "author": "presents",
+  "description": "让 AI 听懂音乐：本机 DSP 分析速度、拍点、调性、和弦、曲式、能量与情绪线索。纯 Node + ffmpeg，零 npm 依赖、零模型下载、音频不出本机。",
+  "dependencies": {},
+  "environments": null,
+  "tags": [
+    "音乐",
+    "音频",
+    "分析",
+    "本地DSP"
+  ],
+  "releases": {
+    "5.0.0": {
+      "date": "2026-12-10",
+      "note": "feat: 首发 5.x — 5 个工具（完整分析 / 节奏 / 文件探查 / 音频直链下载 / 解码链路自检）；Ellis 节拍跟踪、Krumhansl 调性、Foote 曲式，全部本机 DSP，零 npm 依赖、零模型下载、音频不上传。",
+      "file": "https://github.com/presents0721/presents.MusicEar/releases/download/presents.MusicEar-v5.0.0/presents.MusicEar.zip"
+    }
+  }
+}
