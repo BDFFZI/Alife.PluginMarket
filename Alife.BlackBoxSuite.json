@@ -115,6 +115,18 @@
           "OpenCvSharp4.runtime.win": "==4.13.0.20260627"
         }
       }
+    },
+    "5.52": {
+      "date": "2026-12-10T18:36:00",
+      "note": "【小更 5.52】修复音频输出端点检测读取不到的问题：\n1. 根因是音频模块与设备模块各自定义了同名 ComImport 组件（同一 CLSID），.NET 封送缓存绑定到其中一个类型后，另一处再实例化即抛类型转换异常，导致宿主进程内读取默认音频端点恒返回空、缓存永不刷新；\n2. 统一复用音频模块那套可靠 COM 定义并删除重复死代码，修复后每两秒实时跟随系统默认端点变化，切换设备可正常识别与报备。",
+      "file": "https://github.com/AmanOvOqp/Alife.BlackBoxSuite/releases/download/v5.52/BlackBoxSuite_v5.52.zip",
+      "dependencies": null,
+      "environments": {
+        "nuget": {
+          "OpenCvSharp4": "==4.13.0.20260627",
+          "OpenCvSharp4.runtime.win": "==4.13.0.20260627"
+        }
+      }
     }
   }
 }
