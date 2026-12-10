@@ -1,0 +1,26 @@
+{
+  "id": "presents.TeasePlay",
+  "name": "挑逗玩闹",
+  "author": "presents",
+  "description": "人设通用的多语言玩闹台词引擎：12 语种 / 8 情绪 / 5 档强度，中性吐槽为默认词包，雌小鬼与猫娘为可选词包；情境识别、防重复、混合语言、定时与主动搭话联动、本地可视化面板。默认不主动开口。",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": ""
+  },
+  "environments": {
+    "nuget": {},
+    "pip": {}
+  },
+  "tags": [
+    "角色互动",
+    "娱乐",
+    "多语言",
+    "台词"
+  ],
+  "releases": {
+    "5.0.0": {
+      "date": "2026-12-10",
+      "note": "首个公开发布：12 语种 / 8 情绪 / 5 档，情境识别、防重复、混合语言、定时与主动搭话联动、本地面板与 14 个 AI 工具。",
+      "file": "https://github.com/presents0721/presents.TeasePlay/releases/download/TeasePlay-v5.0.0/presents.TeasePlay.zip"
+    }
+  }
+}
