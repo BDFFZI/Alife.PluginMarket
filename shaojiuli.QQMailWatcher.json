@@ -1,0 +1,27 @@
+{
+  "id": "shaojiuli.QQMailWatcher",
+  "name": "QQ邮箱实时监听提醒",
+  "author": "shaojiuli（邵九璃）",
+  "description": "通过 IMAP IDLE 实时监听指定发件人邮件，立即发送原文并调用当前角色语言模型翻译及换算北京时间，直接私信推送到指定 QQ 好友（依赖：presents.QQSuite）。",
+  "tags": [
+    "QQ",
+    "邮箱",
+    "提醒",
+    "工具"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-12-12 12:05",
+      "note": "QQ邮箱实时监听提醒 v1.0.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/shaojiuli.QQMailWatcher-v1.0.0/shaojiuli.QQMailWatcher-1.0.0.zip"
+    }
+  }
+}
