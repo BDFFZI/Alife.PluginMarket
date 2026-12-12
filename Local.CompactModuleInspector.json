@@ -1,0 +1,24 @@
+{
+  "id": "Local.CompactModuleInspector",
+  "name": "通用模块说明折叠",
+  "author": "shaojiuli（邵九璃）",
+  "description": "为所有模块设置页提供默认收起的模块说明和统一展开按钮，不修改各业务插件（无外部插件依赖）。",
+  "tags": [
+    "UI",
+    "工具",
+    "体验优化"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {},
+  "environments": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-12-12 12:05",
+      "note": "通用模块说明折叠 v1.0.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.CompactModuleInspector-v1.0.0/Local.CompactModuleInspector-1.0.0.zip"
+    }
+  }
+}

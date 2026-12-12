@@ -1,0 +1,26 @@
+{
+  "id": "Local.QQChatGate",
+  "name": "QQ 群聊静默门控",
+  "author": "shaojiuli（邵九璃）",
+  "description": "按群号屏蔽 AI 聊天、唤醒、上下文缓存与消息预处理过滤器，同时保留直连工具命令与群媒体留档（依赖：presents.QQSuite）。",
+  "tags": [
+    "QQ",
+    "群管",
+    "静默"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-12-12 12:05",
+      "note": "QQ 群聊静默门控 v1.0.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.QQChatGate-v1.0.0/Local.QQChatGate-1.0.0.zip"
+    }
+  }
+}

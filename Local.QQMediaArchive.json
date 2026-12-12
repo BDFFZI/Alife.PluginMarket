@@ -1,0 +1,26 @@
+{
+  "id": "Local.QQMediaArchive",
+  "name": "群媒体追溯留档",
+  "author": "shaojiuli（邵九璃）",
+  "description": "旁路监听并按需追溯下载指定 QQ 群的图片、动图、视频及合并转发媒体，按群号与类型分类留档并去重（依赖：presents.QQSuite）。",
+  "tags": [
+    "QQ",
+    "媒体",
+    "归档"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-12-12 12:05",
+      "note": "群媒体追溯留档 v1.0.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.QQMediaArchive-v1.0.0/Local.QQMediaArchive-1.0.0.zip"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Local.ConnectionHealth",
+  "name": "连接巡检与主人报备",
+  "author": "shaojiuli（邵九璃）",
+  "description": "白天定时真实请求灵枢模型，私信配置联系人报告成功、容灾或失败；夜间暂停，QQ 断线暂存，恢复后补报（依赖：presents.QQSuite、Alife.Plugin.LanguageModelRouter）。",
+  "tags": [
+    "QQ",
+    "巡检",
+    "灵枢",
+    "工具"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": "",
+    "Alife.Plugin.LanguageModelRouter": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-12-12 12:05",
+      "note": "连接巡检与主人报备 v1.0.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.ConnectionHealth-v1.0.0/Local.ConnectionHealth-1.0.0.zip"
+    }
+  }
+}

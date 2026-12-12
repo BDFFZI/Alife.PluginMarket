@@ -1,0 +1,28 @@
+{
+  "id": "Local.GroupAISurvival",
+  "name": "群聊 AI 生存指南",
+  "author": "shaojiuli（邵九璃）",
+  "description": "四合一 QQ 群聊与表情辅助插件：1. 表情静默与情绪补充（私聊/群聊独立可用）；2. 原图指纹去重与表情包静默收藏；3. 拒绝/劝导话术静默拦截；4. 观望/活跃/避让群聊节奏调度与防抖（依赖：presents.QQSuite）。",
+  "tags": [
+    "QQ",
+    "群聊",
+    "表情",
+    "图片去重",
+    "工具"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.5.0": {
+      "date": "2026-12-12 11:55",
+      "note": "v1.5.0：独立纯表情静默与情绪补充、原图目录自动查找、4大块设置重构、默认仅开启前3项并清理个人配置。",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.GroupAISurvival-v1.5.0/Local.GroupAISurvival-1.5.0.zip"
+    }
+  }
+}

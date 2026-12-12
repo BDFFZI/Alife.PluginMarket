@@ -1,0 +1,27 @@
+{
+  "id": "Local.QQLinkDownloader",
+  "name": "QQ 链接媒体下载",
+  "author": "shaojiuli（邵九璃）",
+  "description": "X/推特链接直接下载图片和视频并支持订阅通知与本地归档，绕过普通聊天，不请求模型（依赖：presents.QQSuite）。",
+  "tags": [
+    "QQ",
+    "下载",
+    "媒体",
+    "工具"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.0.0": {
+      "date": "2026-12-12 12:05",
+      "note": "QQ 链接媒体下载 v1.0.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.QQLinkDownloader-v1.0.0/Local.QQLinkDownloader-1.0.0.zip"
+    }
+  }
+}

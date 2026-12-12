@@ -1,0 +1,27 @@
+{
+  "id": "Local.QQMediaBudget",
+  "name": "QQ 媒体节流",
+  "author": "shaojiuli（邵九璃）",
+  "description": "图片本地有损压缩后按大小、像素与会话频率限流；超限媒体静默不唤醒，文件仅留元数据（依赖：presents.QQSuite）。",
+  "tags": [
+    "QQ",
+    "媒体",
+    "节流",
+    "工具"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/shaojiuli/Alife-Plugins",
+  "dependencies": {
+    "presents.QQSuite": ""
+  },
+  "environments": {},
+  "releases": {
+    "1.1.0": {
+      "date": "2026-12-12 12:05",
+      "note": "QQ 媒体节流 v1.1.0 初始发布版",
+      "file": "https://github.com/shaojiuli/Alife-Plugins/releases/download/Local.QQMediaBudget-v1.1.0/Local.QQMediaBudget-1.1.0.zip"
+    }
+  }
+}
