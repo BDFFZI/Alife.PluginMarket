@@ -174,6 +174,20 @@
           "System.Security.Cryptography.ProtectedData": ">=9.0.0"
         }
       }
+    },
+    "5.1.0": {
+      "date": "2026-12-12",
+      "note": "①新增「同时看多图」：同一轮里连续查看多张图/多段视频音频时会合并成一次查看，模型能同时看到全部内容，对比多张图、看一组截图不再一张一张干等；②同一批里某张图加载失败只影响它自己，其余内容照常发送，并提示哪一条没加载成功；③自定义命令更抗消息头变化：Alife 5.7 改了消息外壳的写法后命令照样能认出，面板里还能补「附加外壳规则」、查看最近未识别的命令；④临时查看的内容仍在分析结束后自动移出上下文，常驻与「限制媒体保留轮数」的规则不变。注意：需 Alife 5.x",
+      "file": "https://github.com/L134283/Alife.Plugin.LanguageModelRouter/releases/download/LanguageModelRouter-v5.1.0/Alife.Plugin.LanguageModelRouter.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.TokenStatistics": ""
+      },
+      "environments": {
+        "nuget": {
+          "System.Security.Cryptography.ProtectedData": ">=9.0.0"
+        }
+      }
     }
   }
 }
