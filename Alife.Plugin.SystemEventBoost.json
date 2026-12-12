@@ -78,6 +78,11 @@
       "date": "2026-11-29",
       "note": "节奏与陪伴大更新：① 报点节奏可选固定间隔、逐轮递增、自定义序列（如 30 秒→2 分钟→5 分钟）或每日/每小时定点，还能限定活跃时段与星期。② 新增「第二主轨」：与主报点并行的第二条自主事件，可自建提醒或直接复用默认报点/学习模式/自定义模式，支持静默、桌宠气泡、QQ 私聊、Poke 提醒，高峰时段自动暂停。③ 新增连环催办：按间隔高频提醒，到设定轮数自动升级为 QQ 私聊+桌宠双通道，达成后一句话停止。④ 新增专注学习模式：45 分钟专注 + 10 分钟放风，专注越久提醒越少，分心可一键清零；黑盒低头抓包联动改为面板可选开关（默认关闭）。注意：需要 Alife.Client ≥ 5.0.0。",
       "file": "https://github.com/L134283/Alife-SystemEventBoost/releases/download/SystemEventBoost-v5.1.0/Alife.Plugin.SystemEventBoost.zip"
+    },
+    "5.2.0": {
+      "date": "2026-12-12",
+      "note": "主动事件与兼容性更新：① 新增「一键暂停/恢复全部主动事件」，面板开关或对 AI 说一句即可把周期报点、定时任务、第二主轨、定点报时与连环催办一起冻结，恢复后照原节奏继续，挂件会显示暂停状态。② 暂停原因可自定义，暂停期间挂件的「催一下」不生效，避免忘关后被突然提醒。③ 适配 Alife.Client 5.7.0 的系统事件接口调整，同一份插件在 5.0~5.7 均可正常加载，老客户端升级插件不会失效。注意：需要 Alife.Client ≥ 5.0.0。",
+      "file": "https://github.com/L134283/Alife-SystemEventBoost/releases/download/SystemEventBoost-v5.2.0/Alife.Plugin.SystemEventBoost.zip"
     }
   }
 }
