@@ -16,11 +16,6 @@
     "Alife.Function.Speech": ">=5.1.0"
   },
   "releases": {
-    "5.3.0": {
-      "date": "2026-12-14 09:19:41",
-      "note": "feat: 唤醒词支持 {name} 通配角色名称，默认唤醒词改为角色名重复两次。\nfeat: 麦克风自动关闭改为按 AI 不活跃时长计算，并在运行状态中显示倒计时。\nfix: Android 系统声音与麦克风可同时使用，改善系统回声消除。\nfix: 调整语音设置顺序，将唤醒词移动到按键说话之后。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory/5.3.0.zip"
-    },
     "5.2.1": {
       "date": "2026-12-7 19:26:16",
       "note": "fix: 修复 Android 录音取消异常类型解析问题。",

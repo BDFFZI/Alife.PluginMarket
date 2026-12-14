@@ -21,11 +21,6 @@
     }
   },
   "releases": {
-    "5.0.2": {
-      "date": "2026-12-14 09:19:41",
-      "note": "fix: 模块分类调整为关键词监听。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.AuditoryKeyword.Zipformer/5.0.2.zip"
-    },
     "5.0.1": {
       "date": "2026-12-8 09:12:58",
       "note": "fix: 模块名称由 Zipformer关键词唤醒改为 Zipformer关键词识别",

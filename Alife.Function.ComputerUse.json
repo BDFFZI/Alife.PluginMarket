@@ -16,11 +16,6 @@
     "Alife.Function.Language.OpenAI": ""
   },
   "releases": {
-    "5.0.2": {
-      "date": "2026-12-14 09:19:41",
-      "note": "fix: 改用 Vision 插件的跨平台截图与 SkiaSharp 图像处理。\nfix: 截图坐标统一按图片像素换算，支持全屏 Screenshot 与局部 Zoom。\nfix: 操作后统一返回全屏截图，减少区域截图与坐标误差。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ComputerUse/5.0.2.zip"
-    },
     "5.0.1": {
       "date": "2026-12-7 16:24:39",
       "note": "fix: 移除 Windows 端遗留调试代码。",
