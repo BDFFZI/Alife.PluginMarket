@@ -1,0 +1,26 @@
+{
+  "id": "Nexus.Memory",
+  "name": "记忆中枢",
+  "author": "presents",
+  "description": "六层记忆穹顶：原声封存、低频萃取、本地织卷、矿脉事实、关系星图、回溯与自发浮现。省 token，不丢旧事，带完整可视化面板。此版本为 5.53.0 老版本存档，供仍在对应老框架上运行的用户使用。",
+  "tags": [
+    "记忆",
+    "记忆中枢",
+    "知识图谱",
+    "向量检索",
+    "隐私"
+  ],
+  "platforms": null,
+  "source": "https://github.com/presents0721/presents.Nexus.Memory",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": ""
+  },
+  "environments": null,
+  "releases": {
+    "5.53.0": {
+      "date": "2026-12-15",
+      "note": "老版本存档 5.53.0：六层记忆穹顶（L0 原声/L1 萃取/L2 织卷/L3 沉淀/L4 铭刻/L5 心核）、本地词频+关系星图回溯、自发联想与浮现调度、可视化面板。已清理本机隐私（QQ号示例/角色代词/绝对路径/token/key 0 命中）。",
+      "file": "https://github.com/presents0721/presents.Nexus.Memory/releases/download/Nexus.Memory-v5.53.0/Nexus.Memory-5.53.0.zip"
+    }
+  }
+}
