@@ -1,0 +1,31 @@
+{
+  "id": "Alife.Function.Ocr.Rapid",
+  "name": "RapidOCR 文字识别",
+  "author": "Alife官方",
+  "description": "基于 PaddleOCR ONNX 的本地文字识别，支持中英文，Windows 与 Android 通用。",
+  "tags": [
+    "文字识别",
+    "OCR",
+    "官方"
+  ],
+  "platforms": ["Windows", "Android"],
+  "source": "https://github.com/BDFFZI/Alife",
+  "dependencies": {
+    "Alife.Function.AIModelUtility": "",
+    "Alife.Function.Vision": ""
+  },
+  "environments": {
+    "nuget": {
+      "RapidOcrNet": ">=3.1.0",
+      "SkiaSharp.NativeAssets.Win32": ">=3.119.1",
+      "SkiaSharp.NativeAssets.Android": ">=3.119.1"
+    }
+  },
+  "releases": {
+    "5.0.0": {
+      "date": "2026-12-15 12:33:20",
+      "note": "feat: 新增 RapidOCR 本地文字识别插件，基于 PP-OCRv5 ONNX，支持中英文。\nfeat: 支持 Windows 与 Android，按需下载模型，并通过统一 IOcrModel 接口供其他插件复用。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Ocr.Rapid/5.0.0.zip"
+    }
+  }
+}

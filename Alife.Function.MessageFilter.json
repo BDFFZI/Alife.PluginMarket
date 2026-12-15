@@ -9,6 +9,11 @@
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-15 12:33:20",
+      "note": "feat: 新增移除纯注释回复，避免无实际内容的对话污染上下文。\nfix: 修复回复格式校验后思考标记可能残留的问题。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.MessageFilter/5.1.0.zip"
+    },
     "5.0.1": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 模块分类由「生活环境」调整为「运行环境」\nfix: 界面改用 --alife-* 主题令牌，适配黑夜模式",

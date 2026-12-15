@@ -10,16 +10,23 @@
   "platforms": ["Windows", "Android"],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.FunctionCaller": ""
+    "Alife.Function.AIModelUtility": ">=5.1.1",
+    "Alife.Function.FunctionCaller": "",
+    "Alife.Function.Language.OpenAI": ""
   },
 
   "environments": {
     "nuget": {
-      "System.Drawing.Common": ">=9.0.0",
+      "SkiaSharp": ">=3.119.1",
       "Vortice.Direct3D11": ">=3.8.1"
     }
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-15 12:33:20",
+      "note": "feat: 新增统一 IOcrModel 接口，视觉分析可自动附带本地 OCR 结果。\nfeat: 截图能力重构为跨平台 ScreenCapture，Windows 使用 WGC、Android 使用 MediaProjection。\nfix: 图像处理迁移到 SkiaSharp，移除 System.Drawing 依赖。\nfix: 图片可直接加入多模态内容队列，并统一使用共享 MIME 类型检测。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision/5.1.0.zip"
+    },
     "5.0.2": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 模块分类由「实用工具」调整为「交互方式」\nfix: 界面改用 --alife-* 主题令牌，适配黑夜模式",
