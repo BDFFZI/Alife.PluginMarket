@@ -139,6 +139,11 @@
       "date": "2026-12-04",
       "note": "①APP-MCP 模板模式下，AI 可以按模板名查询该模板有哪些可填的输入（名称、类型、默认值），不再只能看到默认模板；②画风预设按所属模板分组提供给 AI，AI 能知道哪个画风要搭配哪个模板，选错模板时会直接提示应使用的模板；③AI 填了模板里不存在的输入时会收到提醒，并列出该模板可填的输入；④精简给 AI 的功能说明，去掉重复和无效的内容。建议 Alife.Client ≥ 5.2.1",
       "file": "https://github.com/L134283/Alife-Comfyui/releases/download/Comfyui-v5.1.2/Alife.Plugin.Comfyui.zip"
+    },
+    "5.2.0": {
+      "date": "2026-12-18",
+      "note": "①修复 moss 等 JSON 提示词生图报 404：模板名或画风名用了中文引号时不再吞掉后续参数，可正常生图；②JSON 格式的提示词与模板参数支持容错修正，并自动跳过固定前缀避免破坏 JSON 结构；③模板不存在时直接提示当前可用模板，并引导属性值使用英文引号；④优先生图未生效提示不再每次生图刷屏。建议 Alife.Client ≥ 5.2.1",
+      "file": "https://github.com/L134283/Alife-Comfyui/releases/download/Comfyui-v5.2.0/Alife.Plugin.Comfyui.zip"
     }
   }
 }
