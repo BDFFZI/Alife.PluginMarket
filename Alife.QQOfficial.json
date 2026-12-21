@@ -1,4 +1,4 @@
-﻿{
+{
     "id":  "Alife.QQOfficial",
     "name":  "QQ官方机器人接入",
     "author":  "苏染",
@@ -71,6 +71,11 @@
             "date":  "2026-12-10",
             "note":  "工具文档分两册：<QQModule/> 只留日常（发消息、媒体、语音、按钮、流式、撤回、找人、身份、分享、markdown 素材、查群），群管理、入群审批、频道、面板菜单、未封装的端点走 <QQManage/>；「功能文档常驻」只常驻第一册，管理册始终按需注入。流式消息与输入状态挂到真实 msg_id：msgId 留空或填 last 就换成会话里最近收到的那条。设置页与工作台换新封面版式。收信附件说明改成按配置口径。适配宿主改名 ResetTimer 为 ResetScheduledWake。",
             "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.5.37/Suran.QQ-5.5.37.zip"
+        },
+        "5.6.0":  {
+            "date":  "2026-12-21",
+            "note":  "- 内置表情库：插件自带表情，装好即释放到 Storage/Emotes；收信显示 `[表情: 76] 赞`，发信写 `[表情: 76]` 转成平台内嵌表情\n- 收信消息落盘缓存：按会话存最近 24 小时，可查 `QQRecentMessages`；工作台加「消息」页签看实时收发\n- 提示词按 QChat 三段结构重排：主模板 + QQ 身份 + 聊天规则 + 社交风格，工作台加「预设」页签\n- 互动提示：被 @/引用时补回引建议；修好 @ 与引用的识别\n- 入站富内容可读化：卡片解析成标题/描述/链接，语音优先用平台识别文本\n- @ 提示词优先用消息头里的 openid",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.6.0/Suran.QQ-5.6.0.zip"
         }
     }
 }
