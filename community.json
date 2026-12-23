@@ -1,4 +1,34 @@
 {
+  "Alife.Function.UIUtility": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/760"
+  },
+  "Alife.Function.Speech.BertVITS2": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/759"
+  },
+  "Alife.Function.DeskPet.Video": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/758"
+  },
+  "Alife.Function.DeskPet.Live2D": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/757"
+  },
+  "Alife.Function.ChatHistory": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/756"
+  },
+  "Alife.Function.CharacterPresets": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/755"
+  },
   "Alife.Function.Ocr.Rapid": {
     "up": 0,
     "down": 0,
@@ -103,16 +133,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/670"
-  },
-  "Alife.Function.Xiangqi": {
-    "up": 1,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/582"
-  },
-  "Alife.Function.Doudizhu": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/543"
   },
   "jimo-singer": {
     "up": 0,
