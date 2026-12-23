@@ -1,0 +1,26 @@
+{
+  "id": "Alife.Function.DeskPet.Video",
+  "name": "视频桌宠",
+  "author": "Alife官方",
+  "description": "新增视频桌宠，支持待机动作、互动与说话口型。",
+  "tags": [
+    "官方",
+    "桌宠"
+  ],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
+  "source": "https://github.com/BDFFZI/Alife",
+  "dependencies": {
+    "Alife.Function.DeskPet": ">=5.4.0",
+    "Alife.Function.Speech": ">=5.2.0"
+  },
+  "releases": {
+    "5.0.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 新增视频桌宠，支持待机动作、互动与说话口型。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet.Video/5.0.0.zip"
+    }
+  }
+}

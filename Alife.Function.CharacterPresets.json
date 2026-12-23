@@ -1,0 +1,27 @@
+{
+  "id": "Alife.Function.CharacterPresets",
+  "name": "角色预设",
+  "author": "Alife官方",
+  "description": "新增真央和拉菲，可预览声音并创建配套角色。",
+  "tags": [
+    "官方",
+    "角色"
+  ],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
+  "source": "https://github.com/BDFFZI/Alife",
+  "dependencies": {
+    "Alife.Function.DeskPet.Video": ">=5.0.0",
+    "Alife.Function.Speech": ">=5.2.0",
+    "Alife.Function.Speech.BertVITS2": ">=5.0.0"
+  },
+  "releases": {
+    "5.0.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 新增真央和拉菲，可预览声音并创建配套角色。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.CharacterPresets/5.0.0.zip"
+    }
+  }
+}

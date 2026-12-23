@@ -1,25 +1,38 @@
 {
   "id": "Alife.Function.TableGame",
-  "name": "桌游框架",
+  "name": "桌游大厅",
   "author": "Alife官方",
-  "description": "为官方桌游插件提供牌桌座位、回合驱动与对局状态通知的共享框架，本身不提供界面。",
+  "description": "在桌游大厅和角色一起下中国象棋、玩斗地主。",
   "tags": [
     "官方",
     "桌游",
     "框架"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": ""
+  },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 集成中国象棋和斗地主，可在统一大厅开局。请卸载旧版独立中国象棋、斗地主插件。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.1.0.zip"
+    },
     "5.0.1": {
       "date": "2026-11-22 18:49:00",
       "note": "fix: 新增统一游戏中心菜单，集中展示桌游入口",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.0.1.zip",
+      "dependencies": {}
     },
     "5.0.0": {
       "date": "2026-11-20 19:54:27",
       "note": "feat: 新增桌游共享框架，统一牌桌座位、回合驱动与对局状态通知",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.0.0.zip",
+      "dependencies": {}
     }
   }
 }

@@ -7,104 +7,220 @@
     "官方",
     "QQ"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.Speech": "",
+    "Alife.Function.Speech": ">=5.2.0",
     "Alife.Function.FunctionCaller": "",
     "Alife.Function.MessageFilter": "",
     "Alife.Function.SystemEvent": ""
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 支持 QQ 官方机器人、Markdown 消息与按钮交互。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.1.0.zip"
+    },
     "5.0.3": {
       "date": "2026-12-8 09:12:58",
       "note": "fix: 适配 SystemEvent 新的计划唤醒重置接口",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.3.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "5.0.2": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.2.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "5.0.1": {
       "date": "2026-10-24 19:19:47",
       "note": "refactor: 语音模型接口改由 Speech 提供",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/5.0.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.4.1": {
       "date": "2026-9-26 19:54:17",
       "note": "fix:增加snowluma的推荐",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.4.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.4.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.4.0": {
       "date": "2026-9-23 00:17:09",
       "note": "feat:增加当AI收到群组或私人时重置系统更新事件的功能",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.4.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.4.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.3.0": {
       "date": "2026-8-21",
       "note": "feat:增加设置\"唤醒时立即推送\"，当群消息满足唤醒条件时，立即推送缓存的消息",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.3.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.2.1": {
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.2.1.zip",
       "date": "2026-8-14",
-      "note": "fix:增加对音频消息的过滤，减少冗余内容"
+      "note": "fix:增加对音频消息的过滤，减少冗余内容",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.2.0": {
       "note": "feat:qq私聊增加防抖功能\\nfeat:qchat回调为非纯文本区域\\nfix:增加对回复规则的回收，并更新API",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.2.0.zip",
-      "date": "2026-8-12"
+      "date": "2026-8-12",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.1.0": {
       "date": "2026-8-10",
       "note": "feat:将Q群消息接入自动思考功能\nfeat:qq回复后关闭改为无论收发都关闭\nfeat:将qchat设置为纯文本区域，以便发送代码等复杂文本\nfeat:增加显式掉标签检测功能",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.1.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.0.1": {
       "date": "2026-8-5",
       "note": "修复私聊丢失QChat消息头的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.0.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.0.0.zip",
-      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变"
+      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "1.3.0": {
       "date": "2026-6-26",
       "note": "1. 改为显式注入（QQ聊天属于高频交互，老是查文档会导致未命中token开销变大）\n2. 微调提示词并改为初始注入",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.3.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "1.2.0": {
       "date": "2026-6-22",
       "note": "1. 将QQ号信息常驻，并增加防范提示词\n2. 增加私聊和群聊每消息的附加提示词",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.2.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "1.1.0": {
       "date": "2026-6-18",
       "note": "1. 优化群消息状态的监视面板，适配多群情况\n2. 增加非激活时群缓存消息功能，使AI激活时能有一定的上下文\n3. 增加主动查询群聊天记录的功能",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.1.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "1.0.1": {
       "date": "2026-6-17",
       "note": "1. 将QQ提示词改为文档内容，而非每次注入\n2. 增加QQ号为空时的异常判断",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.0.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "1.0.0": {
       "date": "2026-6-11",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/1.0.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     },
     "4.3.1": {
       "date": "2026-9-11",
       "note": "feat:OneBot根模型新增RawJson属性透传原始报文，供插件读取完整事件",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.3.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.QChat/4.3.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.SystemEvent": ""
+      }
     }
   }
 }

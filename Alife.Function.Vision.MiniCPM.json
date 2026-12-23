@@ -7,13 +7,14 @@
     "视觉模型",
     "官方"
   ],
-  "platforms": ["Windows"],
+  "platforms": [
+    "Windows"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.AIModelUtility": "",
+    "Alife.Function.AIModelUtility": ">=5.2.0",
     "Alife.Function.Vision": ""
   },
-
   "environments": {
     "pip": {
       "torch": "",
@@ -27,30 +28,55 @@
     }
   },
   "releases": {
+    "5.0.2": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 显示视觉模型下载进度。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/5.0.2.zip"
+    },
     "5.0.1": {
       "date": "2026-10-24 19:19:47",
       "note": "refactor: 适配 IVisionModel 新位置，依赖 Vision",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/5.0.1.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Vision": ""
+      }
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/5.0.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Vision": ""
+      }
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/4.0.0.zip",
-      "note": "fix:内联平台API"
+      "note": "fix:内联平台API",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Vision": ""
+      }
     },
     "1.1.0": {
       "date": "2026-7-13",
       "note": "1. 去除DownsampleMode配置功能，该功能实测并不兼容，是ai瞎编的玩意\n2. 将模型进程改为静态单例，从而实现复用避免每次激活重复创建",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/1.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/1.1.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Vision": ""
+      }
     },
     "1.0.0": {
       "date": "2026-6-14",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision.MiniCPM/1.0.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Vision": ""
+      }
     }
   }
 }

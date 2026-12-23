@@ -7,12 +7,20 @@
     "官方",
     "系统功能"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.3": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 将统计入口适配到角色工作区。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TokenStatistics/5.1.3.zip"
+    },
     "5.1.2": {
       "date": "2026-12-8 09:12:58",
       "note": "fix: 调整模块分类为客户端增强",

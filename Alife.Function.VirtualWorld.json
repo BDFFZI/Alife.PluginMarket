@@ -6,13 +6,21 @@
   "tags": [
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.Auditory": "",
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.3": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 调整世界群聊界面和主题适配。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.VirtualWorld/5.1.3.zip"
+    },
     "5.1.2": {
       "date": "2026-12-2 23:26:20",
       "note": "fix: 悬浮聊天窗口的历史区除消息气泡外也支持拖动窗口，消息气泡仍用于滚动。\nfix: 增加拖动光标和指针捕获释放处理，改善连续拖拽体验。",

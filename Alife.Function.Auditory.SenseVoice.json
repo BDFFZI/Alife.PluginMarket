@@ -7,63 +7,151 @@
     "听觉模型",
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.AIModelUtility": "",
+    "Alife.Function.AIModelUtility": ">=5.2.0",
     "Alife.Function.Auditory": ""
   },
-
   "environments": {
     "nuget": {
-      "org.k2fsa.sherpa.onnx": ""
+      "org.k2fsa.sherpa.onnx": ">=1.13.5"
     }
   },
   "releases": {
+    "5.0.4": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 显示语音识别模型加载进度。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.4.zip"
+    },
     "5.0.3": {
       "date": "2026-12-1 13:20:38",
       "note": "fix: 更新使用新语音识别模型接口。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.3.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "5.0.2": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.2.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "5.0.1": {
       "date": "2026-10-24 19:19:47",
       "note": "refactor: 适配 IAuditoryModel 新位置，新增对 Auditory 的依赖",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.1.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/5.0.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "4.1.2": {
       "date": "2026-9-16 22:00:56",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/4.1.2.zip",
-      "note": "fix:优化默认识别参数，提高识别灵敏度"
+      "note": "fix:优化默认识别参数，提高识别灵敏度",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "4.1.1": {
       "date": "2026-9-16 01:18:45",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/4.1.1.zip",
-      "note": "fix:针对VAD切片增加额外的开头补偿音频，尝试修复语音输入首字丢失的问题"
+      "note": "fix:针对VAD切片增加额外的开头补偿音频，尝试修复语音输入首字丢失的问题",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "4.1.0": {
       "date": "2026-8-14",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/4.1.0.zip",
-      "note": "feat:支持了新的语言识别接口"
+      "note": "feat:支持了新的语言识别接口",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/4.0.0.zip",
-      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变"
+      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     },
     "1.0.0": {
       "date": "2026-6-14",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory.SenseVoice/1.0.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Auditory": ""
+      },
+      "environments": {
+        "nuget": {
+          "org.k2fsa.sherpa.onnx": ""
+        }
+      }
     }
   }
 }

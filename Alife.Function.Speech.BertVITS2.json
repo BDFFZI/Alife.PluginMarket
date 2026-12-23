@@ -1,0 +1,31 @@
+{
+  "id": "Alife.Function.Speech.BertVITS2",
+  "name": "Bert-VITS2 语音合成",
+  "author": "Alife官方",
+  "description": "新增本地语音合成模型，可选择不同音色。",
+  "tags": [
+    "官方",
+    "语音模型"
+  ],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
+  "source": "https://github.com/BDFFZI/Alife",
+  "dependencies": {
+    "Alife.Function.Speech": ">=5.2.0"
+  },
+  "environments": {
+    "nuget": {
+      "Microsoft.ML.OnnxRuntime.Managed": ">=1.27.0",
+      "org.k2fsa.sherpa.onnx": ">=1.13.5"
+    }
+  },
+  "releases": {
+    "5.0.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 新增本地语音合成模型，可选择不同音色。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.BertVITS2/5.0.0.zip"
+    }
+  }
+}

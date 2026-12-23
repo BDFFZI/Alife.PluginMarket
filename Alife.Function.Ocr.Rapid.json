@@ -8,10 +8,13 @@
     "OCR",
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.AIModelUtility": "",
+    "Alife.Function.AIModelUtility": ">=5.2.0",
     "Alife.Function.Vision": ""
   },
   "environments": {
@@ -22,10 +25,19 @@
     }
   },
   "releases": {
+    "5.0.1": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 显示 OCR 模型下载进度。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Ocr.Rapid/5.0.1.zip"
+    },
     "5.0.0": {
       "date": "2026-12-15 12:33:20",
       "note": "feat: 新增 RapidOCR 本地文字识别插件，基于 PP-OCRv5 ONNX，支持中英文。\nfeat: 支持 Windows 与 Android，按需下载模型，并通过统一 IOcrModel 接口供其他插件复用。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Ocr.Rapid/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Ocr.Rapid/5.0.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.Vision": ""
+      }
     }
   }
 }

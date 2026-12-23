@@ -6,133 +6,351 @@
   "tags": [
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.FunctionCaller": "",
     "Alife.Function.MessageFilter": "",
     "Alife.Function.TokenStatistics": ""
   },
-  "environments": {
-    "nuget": {
-      "DuckDB.NET.Data.Full": ">=1.5.3"
-    },
-    "pip": {
-      "transformers": "",
-      "torch": "",
-      "sentencepiece": ""
-    }
-  },
   "releases": {
+    "5.0.5": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 优化记忆压缩提示词。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.5.zip"
+    },
     "5.0.4": {
       "date": "2026-11-18 21:53:52",
       "note": "fix: 修改记忆压缩提示词，不再要求过多内容，优先精简\nfix: 提示词增强主动回忆以及提示主动时的synopsis作用",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.4.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.4.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "5.0.3": {
       "date": "2026-11-1 18:35:17",
       "note": "fix: 记忆压缩的提示词标签由 [记忆归档] 改为 [记忆压缩]，与存档名和插件内的压缩命名保持一致",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.3.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "5.0.2": {
       "date": "2026-11-1 16:34:33",
       "note": "fix: 记忆压缩的提示词加上 [记忆归档] 标签，让归档开销能在 Token 统计里单独计入",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.2.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.5.0": {
       "date": "2026-10-11 23:15:21",
       "note": "feat:增加向量检索开关（默认关闭，避免拉起Python/torch模型开销）\nfeat:记忆压缩提示词、压缩模型、思考压缩可配置\nfeat:记忆搜索支持关键词与语义排序",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.5.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.5.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.4.2": {
       "date": "2026-10-7 20:44:58",
       "note": "fix:改用异步方式编辑对话历史，避免潜在死锁",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.4.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.4.2.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.4.1": {
       "date": "2026-9-26 19:54:17",
       "note": "fix:修复使用自定义压缩模型时不勾选无法创建的问题\nfix:改用接口访问消息过滤",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.4.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.4.1.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.4.0": {
       "date": "2026-9-13 23:32:18",
       "note": "feat:记忆压缩不再直接操作真实ChatHistory，改为快照分析+副本归纳+锚点验证+原子替换，压缩期间不阻塞对话",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.4.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.4.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.3.0": {
       "date": "2026-9-10 20:39:54",
       "note": "feat:记忆压缩允许使用自定义语言模型类型",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.3.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.2.3": {
       "date": "2026-8-22",
       "note": "fix:修复压缩异常时不会归还思考请求的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.3.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.2.2": {
       "date": "2026-8-22",
       "note": "fix:修复对异常状态自动修复功能的bug",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.2.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.2.1": {
       "date": "2026-8-22",
       "note": "fix:增加对ai压缩内容过短的判断，防止遇到ai未压缩的情况",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.1.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.2.0": {
       "date": "2026-8-21",
       "note": "feat:去掉检测到关键词引导AI回忆\nfeat:进行记忆压缩时可选是否思考，默认开启\nfeat:增加对记忆插件重载的支持\nfix:过滤对话记录时检测逆序问题，对逆序区域进行自动的合并升级\nfeat:增加当记忆存储token达到120,000（可自定义）时的一个警告功能。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.2.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.1.1": {
       "date": "2026-8-10",
       "note": "fix:微调提示词\nfix:将IInteractor依赖改为Interactor",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.1.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.1.1.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.1.0": {
       "date": "2026-8-5",
       "note": "fix:修复存储记忆时继续对话，有概率导致角色永远都显示在工作中的问题\\nfix:更新使用新的上下文操作API\\nfeat:保存压缩记忆提前到函数执行之前，并使两者并行执行",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.1.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.0.1": {
       "date": "2026-8-5",
       "note": "fix:优化预设记忆提示词减少ai自行填充标题的问题\nfix:增加对聊天函数抛出异常的处理，异常时增加对压缩提示词的清理",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.0.1.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/4.0.0.zip",
-      "note": "feat:精简默认压缩提示词"
+      "note": "feat:精简默认压缩提示词",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "1.4.0": {
       "date": "2026-7-16",
       "note": "1. 恢复ai主动创建记忆的功能\n2. 将默认最高压缩等级调整到8级，8级存档相当于半年的记忆量\n3. 修复初始注入记忆后未同步索引，导致意外多次触发上下文增加事件的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.4.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.4.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "1.3.0": {
       "date": "2026-7-1",
       "note": "1. 将提示词改为隐式注入\n2. 提示增加恢复记忆的方法说明",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.3.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "1.2.0": {
       "date": "2026-6-27",
       "note": "1. 将记忆说明提示词改为显示注入\n2. 优化缩减记忆说明提示词",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.2.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "1.1.0": {
       "date": "2026-6-22",
       "note": "1. 增加识别到关键词主动提醒回忆的功能\n2. 修复压缩记忆时不会命中缓存的问题\n3. 删除对消除情绪信息等的约束（希望能增加一点人物个性）\n4. 去除编辑永久记忆的功能（没啥用还破坏命中）\n5. 将默认压缩数量增加到70（可以减少上下文重组次数，和重组时的未命中信息数）",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.1.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     },
     "1.0.0": {
       "date": "2026-6-11",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/1.0.0.zip",
+      "environments": {
+        "nuget": {
+          "DuckDB.NET.Data.Full": ">=1.5.3"
+        },
+        "pip": {
+          "transformers": "",
+          "torch": "",
+          "sentencepiece": ""
+        }
+      }
     }
   }
 }

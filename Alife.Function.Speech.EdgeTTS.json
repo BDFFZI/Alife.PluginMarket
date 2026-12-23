@@ -7,47 +7,106 @@
     "语音模型",
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.Speech": ""
+    "Alife.Function.AIModelUtility": "",
+    "Alife.Function.Speech": ">=5.2.0"
   },
-
   "environments": {
+    "nuget": {
+      "NLayer": ">=1.16.0"
+    },
     "pip": {
       "edge-tts": ""
     }
   },
   "releases": {
+    "5.0.3": {
+      "date": "2026-12-23 22:34:04",
+      "note": "fix: 适配流式语音接口及音频解码。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.3.zip"
+    },
     "5.0.2": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.2.zip",
+      "dependencies": {
+        "Alife.Function.Speech": ""
+      },
+      "environments": {
+        "pip": {
+          "edge-tts": ""
+        }
+      }
     },
     "5.0.1": {
       "date": "2026-10-24 19:19:47",
       "note": "refactor: 适配 ISpeechModel 新位置，依赖 Speech",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": ""
+      },
+      "environments": {
+        "pip": {
+          "edge-tts": ""
+        }
+      }
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/5.0.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": ""
+      },
+      "environments": {
+        "pip": {
+          "edge-tts": ""
+        }
+      }
     },
     "4.0.1": {
       "date": "2026-8-10",
       "note": "fix:修复因DNS解析失败导致无法生成音频的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/4.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/4.0.1.zip",
+      "dependencies": {
+        "Alife.Function.Speech": ""
+      },
+      "environments": {
+        "pip": {
+          "edge-tts": ""
+        }
+      }
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/4.0.0.zip",
-      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变"
+      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变",
+      "dependencies": {
+        "Alife.Function.Speech": ""
+      },
+      "environments": {
+        "pip": {
+          "edge-tts": ""
+        }
+      }
     },
     "1.0.0": {
       "date": "2026-6-14",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.EdgeTTS/1.0.0.zip",
+      "dependencies": {
+        "Alife.Function.Speech": ""
+      },
+      "environments": {
+        "pip": {
+          "edge-tts": ""
+        }
+      }
     }
   }
 }

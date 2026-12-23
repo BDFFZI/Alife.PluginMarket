@@ -1,143 +1,275 @@
 {
   "id": "Alife.Function.DeskPet",
-  "name": "桌宠交互",
+  "name": "桌宠核心",
   "author": "Alife官方",
-  "description": "将Live2D桌宠集成到AI系统中，实现表情同步与交互反馈（支持Cubism 3+）。",
+  "description": "提供统一桌宠控制，请配合视频桌宠或 Live2D 桌宠使用。",
   "tags": [
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.FunctionCaller": "",
-    "Alife.Function.MessageFilter": "",
-    "Alife.Function.Speech": ">=5.1.0"
+    "Alife.Function.FunctionCaller": ">=5.1.0",
+    "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.4.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 统一桌宠动作控制，拆分模型提供者。原 Live2D 用户请同时安装 Live2D 桌宠。\nfix: 降低待机开销。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.4.0.zip"
+    },
     "5.3.3": {
       "date": "2026-12-7 16:24:39",
       "note": "fix: 改用新的语音服务接口。\nfix: 修复真实口型功能丢失。\nfix: 默认关闭输入框。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.3.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.3.2": {
       "date": "2026-12-1 13:20:38",
       "note": "fix: 修复连续往边缘拖拽后，无法立即回拖的问题。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.2.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.3.1": {
       "date": "2026-11-30 12:28:22",
       "note": "fix: 撤回 5.3.0 中误发布的桌宠聊天记录功能，恢复 5.2.1 的桌宠行为。\nfix: 移除桌宠对 Alife.Function.ChatWindow 的依赖。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.3.0": {
       "date": "2026-11-29 23:58:01",
       "note": "feat: 新增桌宠窗口内聊天记录悬浮面板，悬停时钟图标显示、移开自动收起、滚轮翻阅。\nfeat: 锁定鼠标穿透状态下同样支持悬浮查看聊天记录。\nperf: 面板关闭时不推送消息更新，打开时同步完整历史。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.3.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.2.1": {
       "date": "2026-11-29 18:05:27",
       "note": "fix: 统一渲染精度配置字段为 RenderScale，并恢复 Android 默认 1.0 倍 / 30 FPS、Windows 默认 2.0 倍 / 60 FPS。\n配置保存后即时应用，窗口缩放时画布分辨率继续按设定倍数跟随。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.2.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.2.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.2.0": {
       "date": "2026-11-29 07:09:34",
       "note": "fix: 修复桌宠停止说话后口型未归零、一直无法自动闭嘴的问题。\nfeat: 新增渲染精度倍数配置，可调整 Live2D 画布分辨率。\nfeat: 新增帧率上限配置，Android 默认 24 FPS、渲染精度 0.8；Windows 默认 60 FPS、渲染精度 1.5。\n配置保存后即时应用，窗口缩放时画布分辨率会继续按设定倍数跟随。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.2.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.1.1": {
       "date": "2026-11-22 22:33:37",
       "note": "fix: 修复 AI 说完后口型可能未自动闭合的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.1.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.1.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.1.0": {
       "date": "2026-11-20 16:30:40",
       "note": "feat: 移除总是置顶功能，此功能会导致其他窗口异常",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.1.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.0.1": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.0.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0，支持跨平台桌宠并修正 Razor 资源打包",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.0.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.7.0": {
       "date": "2026-10-12 23:56:03",
       "note": "feat:增加真音量口型功能，配合语音插件按真实语音包络驱动口型\nfeat:增加音频驱动口型开关",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.7.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.7.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.6.0": {
       "date": "2026-9-28 19:50:41",
       "note": "feat:置顶维持逻辑抽离为独立模块，增加图钉开关控制是否周期性维持置顶（默认开启）",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.6.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.6.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.5.0": {
       "date": "2026-9-27 23:43:48",
       "note": "feat:增加口型功能开关\nfeat:重置功能增加对模型自身缩放位置的重置",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.5.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.5.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.4.0": {
       "date": "2026-9-27 23:01:20",
       "note": "feat:完全对齐字幕和音频\nfeat:增加说话口型功能\nfeat:实现并行说话功能",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.4.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.4.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.3.0": {
       "date": "2026-9-27 15:08:45",
       "note": "feat:调整字幕自动消失逻辑，配合语音时应该保持对齐\nfeat:当锁定状态时，如果鼠标移动到角色身上，则进入半透明状态\nfeat:增加自动重新置顶功能，确保角色能一直显示在前方\nfix:对GetCursorScreenPointAsync增加超时异常捕获，允许超时而不破坏循环\nfix:修复启动动画丢失问题\nfix:修复说话时面朝方向未正对的问题\nfix:修复UI上的部分文案错误",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.3.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.2.3": {
       "date": "2026-9-16 01:18:45",
       "note": "fix:使输入框在鼠标穿透模式下也可以正常使用",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.3.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.2.2": {
       "date": "2026-9-3 01:22:02",
       "note": "fix:修复无法多桌宠多开的问题\nfix:修复概率桌宠启动失败的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.2.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.2.1": {
       "date": "2026-8-29",
       "note": "fix:修复移动时间未正常生效的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.2.0": {
       "date": "2026-8-28",
       "note": "feat:增加鼠标穿透功能\nfeat:让角色区域也可以用于拖拽\nfeat:增加live2d模型大小位置调整功能\nfeat:增加输入框开关功能，修优化提示文案\nfeat:增加最短气泡时间，避免短文本秒没\nfeat:增加窗口等各种数据相对角色的持久化保存\nfeat:更换框架为Electron，并重构代码结构，使其完全的插件化模块化\nfeat:更换模型存储为标准的Storage目录，并将UI改为下拉选择",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.2.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.1.1": {
       "note": "fix:回调气泡时长，并在开始时重置时间\\nfix:增加对回复规则的回收，并更新API",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.1.1.zip",
-      "date": "2026-8-12"
+      "date": "2026-8-12",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.1.0": {
       "date": "2026-8-10",
       "note": "feat:增加显式掉标签检测功能\nfeat:气泡显示时间可配置话并默认延长些\nfix:将IInteractor依赖改为Interactor\nfix:增加对客户端更准确的完整性检测",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.1.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.0.1": {
       "date": "2026-8-5",
       "note": "fix:更新使用新的对话占用API",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.0.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/4.0.0.zip",
-      "note": "fix:内联平台API"
+      "note": "fix:内联平台API",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "1.0.1": {
       "date": "2026-6-17",
       "note": "1. 修复桌宠空格路径问题\n2. 修复桌宠模型选择界面失效问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/1.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/1.0.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     },
     "1.0.0": {
       "date": "2026-6-11",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/1.0.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.1.0"
+      }
     }
   }
 }

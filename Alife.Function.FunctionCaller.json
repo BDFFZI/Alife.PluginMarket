@@ -6,121 +6,156 @@
   "tags": [
     "官方"
   ],
-  "platforms": ["Windows", "Android"],
+  "platforms": [
+    "Windows",
+    "Android"
+  ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.MessageFilter": ""
   },
+  "environments": {
+    "nuget": {
+      "ModelContextProtocol.Core": ">=1.1.0"
+    }
+  },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-23 22:34:04",
+      "note": "feat: 新增函数执行完成通知，可配置对话示例。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.1.0.zip"
+    },
     "5.0.2": {
       "date": "2026-12-15 12:33:20",
       "note": "fix: 阻止隐式文档被重复注入，已打开时直接提示复用。\nfix: 精简隐式功能提示词，降低上下文开销。",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.0.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.0.2.zip",
+      "environments": {}
     },
     "5.0.1": {
       "date": "2026-11-18 21:53:52",
       "note": "fix: 将～添加为分隔符\nfix: 强化speak嵌套用法提示词",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.0.1.zip",
+      "environments": {}
     },
     "5.0.0": {
       "date": "2026-10-23 01:08:34",
       "note": "feat: 适配 Alife 5.0.0",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.0.0.zip",
+      "environments": {}
     },
     "4.4.9": {
       "date": "2026-10-12 20:52:43",
       "note": "fix:调整函数调用提示词结构，使用提示前置并强化注释引导",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.9.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.9.zip",
+      "environments": {}
     },
     "4.4.8": {
       "date": "2026-10-11 23:15:21",
       "note": "fix:精简对话输出规范提示词，调整隐式功能说明结构",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.8.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.8.zip",
+      "environments": {}
     },
     "4.4.7": {
       "date": "2026-10-7 20:44:58",
       "note": "fix:改用异步方式编辑对话历史，避免潜在死锁\nfix:移除标签处理过程中的调试日志输出",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.7.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.7.zip",
+      "environments": {}
     },
     "4.4.6": {
       "date": "2026-10-1 22:21:33",
       "note": "fix:增加对新版本语言模型可重载的兼容\nfix:增加对重载回收的支持",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.6.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.6.zip",
+      "environments": {}
     },
     "4.4.5": {
       "date": "2026-9-29 00:12:07",
       "note": "fix:调整函数调用提示词，强化每次操作前先思考的要求",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.5.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.5.zip",
+      "environments": {}
     },
     "4.4.4": {
       "date": "2026-9-28 23:59:24",
       "note": "fix:Xml函数执行在遇到oneshot函数时也推送流式内容\nfix:修复导致部分插件后台任务死锁的问题\nfix:修复并行任务中的串行队列错误并行的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.4.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.4.zip",
+      "environments": {}
     },
     "4.4.3": {
       "date": "2026-9-28 19:12:52",
       "note": "fix:后台执行默认并行，完成后依旧可收到结果",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.3.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.3.zip",
+      "environments": {}
     },
     "4.4.2": {
       "date": "2026-9-28 12:15:33",
       "note": "fix:优化并行功能实现以及显式化后台执行功能",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.2.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.2.zip",
+      "environments": {}
     },
     "4.4.1": {
       "date": "2026-9-28 00:03:40",
       "note": "fix:移除开发用的log",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.1.zip",
+      "environments": {}
     },
     "4.4.0": {
       "date": "2026-9-27 23:01:20",
       "note": "feat:xml函数新增并行属性，实现多线程工作\nfix:修复异步环境下调用链、函数参数等属性过期的问题",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.4.0.zip",
+      "environments": {}
     },
     "4.3.1": {
       "date": "2026-9-26 21:14:49",
       "note": "fix:恢复大小写不敏感功能",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.3.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.3.1.zip",
+      "environments": {}
     },
     "4.3.0": {
       "date": "2026-9-26 19:54:17",
       "note": "feat:去除名称转小写功能，从而增强函数可读性，并减少开发者要理解内容\nfeat:增加通用后台函数执行功能，从而实现工具与交互的并行进行，并避免角色卡在工作上\nfeat:增加伪思考的提示词，引导ai进行思考（图一乐）\nfeat:增加显示的对话引导功能以及伪思考，增强AI对函数执行的成功率和效率",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.3.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.3.0.zip",
+      "environments": {}
     },
     "4.2.0": {
       "date": "2026-9-6 22:32:41",
       "note": "feat:增加对使用单引号包裹参数的支持，提高ai调用容错率\nfeat:增加McpFunctionCaller，不进行xml转换，直接使用原始的jsonRpc，提高ai调用成功率",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.2.0.zip",
+      "environments": {}
     },
     "4.1.0": {
       "date": "2026-8-10",
       "note": "feat:增加自动思考模式功能，根据功能是否隐式或异常来判断要不要激活思考\nfeat:调整部分API参数要求和名称，使其意图更加准确\nfeat:增加对提示词重载的支持，可以根据注册情况自动更新提示词\nfix:将IInteractor依赖改为Interactor",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.1.0.zip",
+      "environments": {}
     },
     "4.0.1": {
       "date": "2026-8-5",
       "note": "fix:更新使用新的占用理由API",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.0.1.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.0.1.zip",
+      "environments": {}
     },
     "4.0.0": {
       "date": "2026-8-4",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/4.0.0.zip",
-      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变"
+      "note": "插件框架全面重构：从编译加载、代码结构、运行策略全部改变",
+      "environments": {}
     },
     "1.2.0": {
       "date": "2026-7-13",
       "note": "1. 增加当ai调用隐式文档内容，但文档不存在时的自动注入\n2. 将子句分隔符和子句最短句长可配置化，同时提高默认子句句长",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/1.2.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/1.2.0.zip",
+      "environments": {}
     },
     "1.1.0": {
       "date": "2026-6-26",
       "note": "1. 支持Xml开闭标签存储为参数\n2. 新增XmlForm标签，可以将参数转为无需转义的xml内容\n3. 优化提示词文档结构，使其看着更清晰",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/1.1.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/1.1.0.zip",
+      "environments": {}
     },
     "1.0.0": {
       "date": "2026-6-10",
       "note": "初始版本",
-      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/1.0.0.zip"
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/1.0.0.zip",
+      "environments": {}
     }
   }
 }
