@@ -1,4 +1,4 @@
-﻿{
+{
     "id":  "Suran.DailyReport",
     "name":  "群聊日报",
     "author":  "苏染",
@@ -102,6 +102,11 @@
                                    "date":  "2026-11-06",
                                    "note":  "锐评注入角色人设（读 index.json 的「性格与语言」段）；新增手填锐评风格；修系统提示「忽略人设」与注入冲突",
                                    "file":  "https://github.com/Bear-number/Suran.DailyReport/releases/download/v5.1.3/Suran.DailyReport-5.1.3.zip"
-                               }
+                               },
+                               "5.1.10":  {
+                                             "date":  "2026-12-23",
+                                             "note":  "- 适配 Suran.QQ：新增「QQ 通道」配置（auto / onebot / qqofficial），auto 下装了 Suran.QQ 就走官方通道，从本地 24h 消息缓存取历史、读取机器人昵称与头像，跳过 OneBot 连接\n- 自动识别 QChat 并共享连接，拿不到共享客户端时回退独立 WS\n- 设置页换 Breeze 皮肤；消息总数显示加 `/♾️`",
+                                             "file":  "https://github.com/Bear-number/Suran.DailyReport/releases/download/v5.1.10/Suran.DailyReport-5.1.10.zip"
+                                         }
                  }
 }
