@@ -18,6 +18,11 @@
     "Alife.Function.Speech.BertVITS2": ">=5.0.0"
   },
   "releases": {
+    "5.0.1": {
+      "date": "2026-12-24 23:29:08",
+      "note": "feat: 预设页支持待机动画与声线试听，显示下载进度并支持取消、重试。\nfix: 兼容 Android 自动播放与手势。\nfeat: 更新拉菲人设与开场白。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.CharacterPresets/5.0.1.zip"
+    },
     "5.0.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 新增真央和拉菲，可预览声音并创建配套角色。",

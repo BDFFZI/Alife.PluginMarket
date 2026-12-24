@@ -16,6 +16,11 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.4": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 模块分类调整为「基础能力」。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.VirtualWorld/5.1.4.zip"
+    },
     "5.1.3": {
       "date": "2026-12-23 22:34:04",
       "note": "fix: 调整世界群聊界面和主题适配。",

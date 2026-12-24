@@ -17,6 +17,11 @@
     "Alife.Function.Speech": ">=5.2.0"
   },
   "releases": {
+    "5.0.1": {
+      "date": "2026-12-24 23:29:08",
+      "note": "feat: 视频桌宠播放素材时同步音频，支持循环同步和异常清理。\nfix: 修复空字幕未隐藏及 Android 输入区域限制。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet.Video/5.0.1.zip"
+    },
     "5.0.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 新增视频桌宠，支持待机动作、互动与说话口型。",

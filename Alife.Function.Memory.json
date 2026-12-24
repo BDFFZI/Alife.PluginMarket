@@ -17,6 +17,11 @@
     "Alife.Function.TokenStatistics": ""
   },
   "releases": {
+    "5.0.6": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 修复分层记忆压缩：仅裁标签前缀、正确读取已有归档原文，缺失标签/文件或等级不一致时显式报错且不改历史。\nfix: 模块分类调整为「基础能力」。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Memory/5.0.6.zip"
+    },
     "5.0.5": {
       "date": "2026-12-23 22:34:04",
       "note": "fix: 优化记忆压缩提示词。",

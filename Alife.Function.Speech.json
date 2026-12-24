@@ -23,6 +23,11 @@
     }
   },
   "releases": {
+    "5.2.1": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 流式语音改为有界块通道与缓冲池预取，解耦生成和播放并改进取消回收。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech/5.2.1.zip"
+    },
     "5.2.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 支持流式语音合成与播放，更新音频接口，请同步更新语音模型。",

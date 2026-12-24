@@ -17,6 +17,11 @@
     }
   },
   "releases": {
+    "5.0.2": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 模块分类调整为「功能接口」。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Mcp/5.0.2.zip"
+    },
     "5.0.1": {
       "date": "2026-11-1 10:27:54",
       "note": "fix: 界面改用 --alife-* 主题令牌，适配黑夜模式",

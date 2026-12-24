@@ -20,6 +20,11 @@
     }
   },
   "releases": {
+    "5.1.1": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 加固 XmlHandlerTable 并发访问和重复注册/卸载，正确维护函数顺序、并行函数及 XML 表单计数。\nfix: 模块分类调整为「功能接口」。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.FunctionCaller/5.1.1.zip"
+    },
     "5.1.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 新增函数执行完成通知，可配置对话示例。",

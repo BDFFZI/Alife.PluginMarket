@@ -18,6 +18,11 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.1.1": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 修复发送文件或附件时界面消息缺少前缀的问题。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/5.1.1.zip"
+    },
     "5.1.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 支持文件附件、主题切换、消息美化与函数卡片。\nfix: 适配角色工作区。",

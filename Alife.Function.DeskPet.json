@@ -16,6 +16,11 @@
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.4.1": {
+      "date": "2026-12-24 23:29:08",
+      "note": "fix: 串行化字幕气泡显示与清理，新对话及中断时正确清空旧字幕，避免时长和状态竞态。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.4.1.zip"
+    },
     "5.4.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 统一桌宠动作控制，拆分模型提供者。原 Live2D 用户请同时安装 Live2D 桌宠。\nfix: 降低待机开销。",
