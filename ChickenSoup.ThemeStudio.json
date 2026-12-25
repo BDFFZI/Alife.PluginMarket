@@ -2,12 +2,13 @@
  "id": "ChickenSoup.ThemeStudio",
  "name": "主题工坊",
  "author": "ChickenSoup",
- "description": "为 Alife 打造的沙龙书信风独立前端壳插件：集「玫瑰浅 / 月光深 / 清白」三套主题、翻折邮戳便签气泡、拟物声效、古典黑胶唱机与全量原生功能于一体，支持随时一键无损切回原生界面。",
+ "description": "为 Alife 打造的独立前端壳插件：集「玫瑰浅 / 月光深 / 清白」与「赛博青 / 赛博黄 / 霓虹粉」光学玻璃共六套主题、极简微旋钮开关、黑胶唱机与赛博电台、ALIFE 故障解码动效及全量原生功能于一体，支持随时一键无损切回原生界面。",
  "tags": [
   "UI",
   "主题",
   "浪漫",
-  "黑胶唱机"
+  "黑胶唱机",
+  "赛博"
  ],
  "platforms": [
   "Windows"
@@ -54,6 +55,11 @@
    "date": "2026-12-08",
    "note": "流式对话交互锁死与卡顿根治：将后端流式消息推送改为 80ms 定时合帧并在后台线程组装快照，彻底释放 Blazor 主线程与 JSInterop 通道；前端流式增量帧仅更新消息列表与忙碌状态，不再在角色说话期间高频重绘角色列表、模块开关、历史记录及扫描全页 DOM；为对话设置读取增加基于文件修改时间的内存缓存，消除流式期间重复读盘。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.7/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.8": {
+   "date": "2026-12-25",
+   "note": "Alife v5.8.1 全面兼容与赛博光学玻璃三色主题扩展：适配 v5.8.1 UIThemeSystem.SetTheme 明暗同步与新版 CharacterLoadingUI 启动弹窗精准屏蔽，唤醒浮层/模态窗开启时自动抬升壳体层级隔绝外部悬浮挂件；新增「赛博青 / 赛博黄 / 霓虹粉」三套无点阵光学玻璃主题、ALIFE 赛博故障解码字标与电台视觉；角色头像浮窗升级极简纤细线条微旋钮开关，唤醒进度浮层支持古典浪漫黑胶落针与赛博单直线激光扫头进度；彻底隔离 AntDesign 浅色全局字色污染并优化赛博与月光深多处对比度。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.8/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
