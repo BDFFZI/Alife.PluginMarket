@@ -81,6 +81,11 @@
             "date":  "2026-12-23",
             "note":  "- 表情系统改用 Unicode 表情，收信过滤图片/表情包附带的占位表情标签\n- 身份判断改纯 openid 比对，消息里不再标注「所有者」；机器人昵称与头像从 `/users/@me` 读取\n- `QQRecentMessages` 同时返回收到与已发出的消息，消息 ID 显示 8 位短码，引用与撤回可用短码\n- 图片/视频附件行只保留链接，不再固定追加视觉/听觉调用提示\n- 提示词与工具说明统一「QQ官方」口径",
             "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.6.5/Suran.QQ-5.6.5.zip"
+        },
+        "5.7.0":  {
+            "date":  "2026-12-26",
+            "note":  "- 工具文档拆成三册：`<QQModule/>` 日常消息与媒体、`<QQManage/>` 群管理与面板菜单、`<QQChannel/>` 频道与子频道；主提示词按类别点名读哪一册\n- 配置「功能文档常驻」开关说明同步；频道相关函数从管理册移出\n- 工作台按当前角色实例显示，标题区加「角色 · 名字」徽章\n- QQ 语音合成改用临时 wav 文件编码",
+            "file":  "https://github.com/Bear-number/Suran.QQ/releases/download/v5.7.0/Suran.QQ-5.7.0.zip"
         }
     }
 }
