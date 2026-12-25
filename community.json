@@ -1,4 +1,139 @@
 {
+  "presents.Wallpaper": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/649"
+  },
+  "presents.GameWatch": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/677"
+  },
+  "presents.QQSuite": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/645"
+  },
+  "presents.BiliScroll": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/637"
+  },
+  "Mao.Retromem": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/630"
+  },
+  "ChickenSoup.ThemeStudio": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/682"
+  },
+  "Mao.MemoryInject": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/629"
+  },
+  "Bismarck.NightMode": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/621"
+  },
+  "Bismarck.IdleWatch": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/620"
+  },
+  "Alife.QQOfficial": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/597"
+  },
+  "Alife.Plugin.UniversalVideoGen": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/595"
+  },
+  "Alife.Plugin.UniversalImageGen": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/594"
+  },
+  "Alife.Plugin.SystemEventBoost": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/593"
+  },
+  "Alife.Plugin.QQEmoji": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/590"
+  },
+  "Alife.Plugin.ImageGen": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/586"
+  },
+  "Alife.Plugin.DailyFortune": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/585"
+  },
+  "Alife.Plugin.Comfyui": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/584"
+  },
+  "Alife.Function.VirtualWorld": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/576"
+  },
+  "Alife.Function.TableGame": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/572"
+  },
+  "Alife.Function.Speech.SiliconFlow": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/569"
+  },
+  "Alife.Function.Speech.BreezeTTS": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/562"
+  },
+  "Alife.Function.MiniMaxTTS": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/556"
+  },
+  "Alife.Function.DeskPet": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/541"
+  },
+  "Alife.Function.DeerPipe": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/539"
+  },
+  "Alife.Function.ComputerUse": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/712"
+  },
+  "Alife.Function.ChatWindow": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/706"
+  },
+  "AinaLife.Notes": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/529"
+  },
   "Alife.Function.UIUtility": {
     "up": 0,
     "down": 0,
@@ -94,21 +229,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/720"
   },
-  "Alife.Function.ComputerUse": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/712"
-  },
-  "Alife.Function.ChatWindow": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/706"
-  },
-  "ChickenSoup.ThemeStudio": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/682"
-  },
   "ChickenSoup.ChatInputAttach": {
     "up": 0,
     "down": 0,
@@ -118,11 +238,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/533"
-  },
-  "presents.GameWatch": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/677"
   },
   "presents.WatchTogether": {
     "up": 0,
@@ -204,11 +319,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/650"
   },
-  "presents.Wallpaper": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/649"
-  },
   "presents.Vision.Qwen3VL": {
     "up": 0,
     "down": 0,
@@ -223,11 +333,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/646"
-  },
-  "presents.QQSuite": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/645"
   },
   "presents.PluginTestKit": {
     "up": 0,
@@ -259,11 +364,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/638"
   },
-  "presents.BiliScroll": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/637"
-  },
   "Miru.Function.WebChat": {
     "up": 0,
     "down": 0,
@@ -293,16 +393,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/631"
-  },
-  "Mao.Retromem": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/630"
-  },
-  "Mao.MemoryInject": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/629"
   },
   "Itrica.Plugin.OnlineASRAuditoryModel": {
     "up": 0,
@@ -338,16 +428,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/622"
-  },
-  "Bismarck.NightMode": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/621"
-  },
-  "Bismarck.IdleWatch": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/620"
   },
   "BDFFZI.MaoMao.TelegramBot": {
     "up": 0,
@@ -454,30 +534,10 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/598"
   },
-  "Alife.QQOfficial": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/597"
-  },
   "Alife.QQEnhance": {
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/596"
-  },
-  "Alife.Plugin.UniversalVideoGen": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/595"
-  },
-  "Alife.Plugin.UniversalImageGen": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/594"
-  },
-  "Alife.Plugin.SystemEventBoost": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/593"
   },
   "Alife.Plugin.SubAgent": {
     "up": 0,
@@ -488,11 +548,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/591"
-  },
-  "Alife.Plugin.QQEmoji": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/590"
   },
   "Alife.Plugin.PixivSearcher": {
     "up": 0,
@@ -508,21 +563,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/587"
-  },
-  "Alife.Plugin.ImageGen": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/586"
-  },
-  "Alife.Plugin.DailyFortune": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/585"
-  },
-  "Alife.Plugin.Comfyui": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/584"
   },
   "Alife.PayloadDefense": {
     "up": 0,
@@ -554,11 +594,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/577"
   },
-  "Alife.Function.VirtualWorld": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/576"
-  },
   "Alife.Function.TokenStatistics": {
     "up": 0,
     "down": 0,
@@ -574,11 +609,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/573"
   },
-  "Alife.Function.TableGame": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/572"
-  },
   "Alife.Function.SystemEvent": {
     "up": 0,
     "down": 0,
@@ -588,11 +618,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/570"
-  },
-  "Alife.Function.Speech.SiliconFlow": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/569"
   },
   "Alife.Function.Speech.MimoClone": {
     "up": 0,
@@ -624,11 +649,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/563"
   },
-  "Alife.Function.Speech.BreezeTTS": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/562"
-  },
   "Alife.Function.Skill": {
     "up": 0,
     "down": 0,
@@ -653,11 +673,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/557"
-  },
-  "Alife.Function.MiniMaxTTS": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/556"
   },
   "Alife.Function.Mindustry": {
     "up": 0,
@@ -724,20 +739,10 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/542"
   },
-  "Alife.Function.DeskPet": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/541"
-  },
   "Alife.Function.DeskChat": {
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/540"
-  },
-  "Alife.Function.DeerPipe": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/539"
   },
   "Alife.Function.Browser": {
     "up": 0,
@@ -778,11 +783,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/530"
-  },
-  "AinaLife.Notes": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/529"
   },
   "AinaLife.GitHubTool": {
     "up": 0,
