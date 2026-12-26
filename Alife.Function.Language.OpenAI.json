@@ -21,6 +21,11 @@
     }
   },
   "releases": {
+    "5.0.3": {
+      "date": "2026-12-26 22:30:35",
+      "note": "按角色隔离多模态队列，清理临时附件，减少重复发送导致的 HTTP 413。保存设置后立即应用继承值，外部修改公共配置后请重载插件。请先升级客户端至 5.8.3，并同步更新已安装的 Vision 和 ComputerUse。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Language.OpenAI/5.0.3.zip"
+    },
     "5.0.2": {
       "date": "2026-12-15 12:33:20",
       "note": "fix: 改用 AIModelUtility 的共享图片 MIME 检测，兼容无扩展名图片与异常响应。",

@@ -12,7 +12,7 @@
   "dependencies": {
     "Alife.Function.AIModelUtility": ">=5.1.1",
     "Alife.Function.FunctionCaller": "",
-    "Alife.Function.Language.OpenAI": ""
+    "Alife.Function.Language.OpenAI": ">=5.0.3"
   },
 
   "environments": {
@@ -22,6 +22,11 @@
     }
   },
   "releases": {
+    "5.1.2": {
+      "date": "2026-12-26 22:30:35",
+      "note": "临时图片使用角色独立队列。语言模型关闭图片输入时不向它发送图片，独立视觉模型仍可返回文字。请先升级客户端至 5.8.3，并同步更新 Language.OpenAI 和已安装的 ComputerUse。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision/5.1.2.zip"
+    },
     "5.1.1": {
       "date": "2026-12-24 23:29:08",
       "note": "feat: 截图与图片分析直接以图片内容随 Poke 消息进入多模态队列。\nfix: 移除 Windows 的 Microsoft.Windows.SDK.NET.Ref 显式依赖。",

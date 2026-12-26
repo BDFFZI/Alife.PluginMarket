@@ -13,9 +13,14 @@
   "dependencies": {
     "Alife.Function.FunctionCaller": "",
     "Alife.Function.Vision": "",
-    "Alife.Function.Language.OpenAI": ""
+    "Alife.Function.Language.OpenAI": ">=5.0.3"
   },
   "releases": {
+    "5.1.1": {
+      "date": "2026-12-26 22:30:35",
+      "note": "按当前角色的图片输入能力决定是否截屏和回传图片。请先升级客户端至 5.8.3，并同步更新 Language.OpenAI 和 Vision。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ComputerUse/5.1.1.zip"
+    },
     "5.1.0": {
       "date": "2026-12-15 12:33:20",
       "note": "feat: 新增全屏 Screenshot 与局部 Zoom，操作坐标统一按截图像素换算。\nfix: 截图与图像处理迁移到 Vision 的跨平台 ScreenCapture 与 SkiaSharp。\nfix: 操作后统一返回全屏截图，减少区域截图与坐标误差。",
