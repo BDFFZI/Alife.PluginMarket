@@ -17,6 +17,11 @@
     "Alife.Function.Speech": ">=5.2.0"
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-26 15:48:07",
+      "note": "移除桌宠文字输入框；邀请和应答立即返回，后台完成合演并通知；按桌面脚底位置选择二维总距离最小的 2–4 人站位；每位演员使用独立透明舞台轨道同步播放，仅站位 1 播放混音；角色包支持 Performances 及完整站位、坐标和配对视频尺寸/时长校验。改善画面切换时的闪烁。请重新下载真央、拉菲角色包。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet.Video/5.1.0.zip"
+    },
     "5.0.1": {
       "date": "2026-12-24 23:29:08",
       "note": "feat: 视频桌宠播放素材时同步音频，支持循环同步和异常清理。\nfix: 修复空字幕未隐藏及 Android 输入区域限制。",

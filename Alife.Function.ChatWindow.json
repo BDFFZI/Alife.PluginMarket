@@ -13,11 +13,16 @@
   ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.UIUtility": ">=5.0.0",
+    "Alife.Function.UIUtility": ">=5.1.0",
     "Alife.Function.Auditory": ">=5.2.0",
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.2.0": {
+      "date": "2026-12-26 15:48:07",
+      "note": "聊天区与角色浮窗统一附件预览和保存。请同步升级客户端、UIUtility 和 ChatHistory。旧角色请重新选择角色对话浮窗 ChatWindowServer。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatWindow/5.2.0.zip"
+    },
     "5.1.1": {
       "date": "2026-12-24 23:29:08",
       "note": "fix: 修复发送文件或附件时界面消息缺少前缀的问题。",

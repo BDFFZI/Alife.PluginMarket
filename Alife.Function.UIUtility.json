@@ -21,6 +21,11 @@
     }
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-26 15:48:07",
+      "note": "统一图片、音视频、文本及其他文件预览和保存入口，向 Android 传递附件名。请同步更新 ChatWindow 与 ChatHistory。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.UIUtility/5.1.0.zip"
+    },
     "5.0.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 为聊天和上下文界面提供消息排版、格式化与显示设置。",

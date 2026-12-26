@@ -13,9 +13,14 @@
   ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.UIUtility": ">=5.0.0"
+    "Alife.Function.UIUtility": ">=5.1.0"
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-26 15:48:07",
+      "note": "完整背景支持多模态消息、搜索及统一文件预览。修复并发显示问题。请同步更新 UIUtility 至 5.1.0。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ChatHistory/5.1.0.zip"
+    },
     "5.0.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 独立查看、搜索角色的对话上下文。",

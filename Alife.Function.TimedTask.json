@@ -14,6 +14,11 @@
     "Alife.Function.SystemEvent": ""
   },
   "releases": {
+    "5.1.1": {
+      "date": "2026-12-26 15:48:07",
+      "note": "修正 Continue 的一次性唤醒反馈：由 Poke(\"Continue\") 改为 Poke(\"已触发Continue\")，避免模型将反馈误读为再次调用指令并产生跨轮自激；函数说明、接口和依赖不变。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TimedTask/5.1.1.zip"
+    },
     "5.1.0": {
       "date": "2026-12-24 23:29:08",
       "note": "feat: 新增 Continue 立即续行动工具，更新 Await/Awake 说明与文案。\nfix: SystemEvent 改为可选注入，模块分类调整为「基础能力」。",
