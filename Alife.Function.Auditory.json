@@ -24,6 +24,11 @@
     }
   },
   "releases": {
+    "5.3.2": {
+      "date": "2026-12-27 01:12:01",
+      "note": "Android 麦克风录音改用系统回声消除和降噪，调整录音资源释放与系统音频采集。麦克风识别默认空闲关闭时间延长至 180 秒。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory/5.3.2.zip"
+    },
     "5.3.1": {
       "date": "2026-12-23 22:34:04",
       "note": "fix: 适配流式音频回声消除，默认关闭悬浮窗。",

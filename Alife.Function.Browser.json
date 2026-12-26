@@ -20,6 +20,11 @@
     }
   },
   "releases": {
+    "5.3.2": {
+      "date": "2026-12-27 01:12:01",
+      "note": "改善禁止 eval 的网页内容读取，调整 Android 工具栏和浏览窗口布局，适配状态栏、刘海区域和屏幕尺寸变化。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Browser/5.3.2.zip"
+    },
     "5.3.1": {
       "date": "2026-12-24 23:29:08",
       "note": "fix: 移除 Windows 的 Microsoft.Windows.SDK.NET.Ref 显式依赖，由 5.8.1 客户端预载 SDK。",

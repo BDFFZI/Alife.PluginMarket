@@ -22,6 +22,11 @@
     }
   },
   "releases": {
+    "5.0.1": {
+      "date": "2026-12-27 01:12:01",
+      "note": "同一模型包提供两种解码器。Android 使用 FP16 并优先调度大核，Windows 保持 FP32。音色和 44.1 kHz 采样率不变。Android 旧缓存缺少 FP16 时会自动下载约 443 MiB 的模型包，只补齐缺少的文件。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.BertVITS2/5.0.1.zip"
+    },
     "5.0.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 新增本地语音合成模型，可选择不同音色。",
