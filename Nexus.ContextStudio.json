@@ -1,0 +1,26 @@
+{
+  "id": "Nexus.ContextStudio",
+  "name": "记忆编排台",
+  "author": "presents",
+  "description": "「这一次请求到底发了什么给模型」的全景台：把角色预设、系统提示词、记忆、对话历史、便签、技能、多模态一起摊在一条时间线上，可以逐条增删改、排序、开关参与装配，还能把当前这套装配存成快照随时切换。内置 Nexus.Memory 记忆穹顶只读接入，把心核/约束与规则/铭刻/近忆/矿脉折成动态 memory 段；可选开放角色侧工具，让角色自己查看与修改上下文（默认关闭，需显式授权）。",
+  "tags": [
+    "上下文",
+    "提示词",
+    "编排",
+    "记忆",
+    "快照"
+  ],
+  "platforms": null,
+  "source": "https://github.com/presents0721/presents.Nexus.ContextStudio",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": ""
+  },
+  "environments": null,
+  "releases": {
+    "1.0.6": {
+      "date": "2026-12-27",
+      "note": "公开版 1.0.6：全景时间线编辑与快照、角色卡/世界书/酒馆预设导入、Nexus.Memory 记忆穹顶只读接入、12 个角色侧工具（默认关闭，需显式授权）。已清理本机隐私与运行期日志，补完整 README，真编译通过，适配当前宿主 Character.Name 签名。",
+      "file": "https://github.com/presents0721/presents.Nexus.ContextStudio/releases/download/Nexus.ContextStudio-v1.0.6/Nexus.ContextStudio-1.0.6.zip"
+    }
+  }
+}
