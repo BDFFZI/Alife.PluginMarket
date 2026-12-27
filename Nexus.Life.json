@@ -1,0 +1,26 @@
+{
+  "id": "Nexus.Life",
+  "name": "生活层",
+  "author": "presents",
+  "description": "给角色一条自己的时间线：精力、醒/睡、连续活动、今天的小事与小插曲、由角色自己的模型按人设写今天和明天、跨天生活线、软需求、夜间回顾与梦、周度自我回顾、项目经验沉淀、前瞻意图与好奇追问、带闸门的主动消息；支持专用生活模型，本地只做兜底。生活账本只写本地，不写 Nexus.Memory，模拟日常不会自动变成用户事实。公开版仅使用官方 Interactor.Poke 通道，不依赖自定义观察通道。",
+  "tags": [
+    "生活层",
+    "桌宠",
+    "主动消息",
+    "日程",
+    "节律"
+  ],
+  "platforms": null,
+  "source": "https://github.com/presents0721/presents.Nexus.Life",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": ""
+  },
+  "environments": null,
+  "releases": {
+    "1.21.0": {
+      "date": "2026-12-27",
+      "note": "公开版 1.21.0：清理本机绝对路径、Token/Key、QQ号、邮箱与私有人设硬编码（人家/主人/口癖补丁）；移除自定义观察通道，工具回注改用官方 Interactor.Poke，主动轮不往 user 位塞导演词；真编译通过，可直接装官方 Alife。",
+      "file": "https://github.com/presents0721/presents.Nexus.Life/releases/download/Nexus.Life-v1.21.0/Nexus.Life-1.21.0.zip"
+    }
+  }
+}
