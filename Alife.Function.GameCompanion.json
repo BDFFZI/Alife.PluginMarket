@@ -11,7 +11,8 @@
     "官方"
   ],
   "platforms": [
-    "Windows"
+    "Windows",
+    "Android"
   ],
   "source": "https://github.com/BDFFZI/Alife.OfficialPluginStorage",
   "dependencies": {
