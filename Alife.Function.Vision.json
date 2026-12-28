@@ -11,8 +11,7 @@
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.AIModelUtility": ">=5.1.1",
-    "Alife.Function.FunctionCaller": "",
-    "Alife.Function.Language.OpenAI": ">=5.0.3"
+    "Alife.Function.FunctionCaller": ""
   },
 
   "environments": {
@@ -22,6 +21,11 @@
     }
   },
   "releases": {
+    "5.1.3": {
+      "date": "2026-12-28 13:21:53",
+      "note": "恢复 OCR 文字识别，将画面、文字和提示合并发送，解除对 OpenAI 插件的直接依赖。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Vision/5.1.3.zip"
+    },
     "5.1.2": {
       "date": "2026-12-26 22:30:35",
       "note": "临时图片使用角色独立队列。语言模型关闭图片输入时不向它发送图片，独立视觉模型仍可返回文字。请先升级客户端至 5.8.3，并同步更新 Language.OpenAI 和已安装的 ComputerUse。",

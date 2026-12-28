@@ -22,6 +22,11 @@
     }
   },
   "releases": {
+    "5.1.0": {
+      "date": "2026-12-28 13:21:53",
+      "note": "支持直接试听当前选择的音色，多个角色共享模型，减少重复加载。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Speech.BertVITS2/5.1.0.zip"
+    },
     "5.0.1": {
       "date": "2026-12-27 01:12:01",
       "note": "同一模型包提供两种解码器。Android 使用 FP16 并优先调度大核，Windows 保持 FP32。音色和 44.1 kHz 采样率不变。Android 旧缓存缺少 FP16 时会自动下载约 443 MiB 的模型包，只补齐缺少的文件。",

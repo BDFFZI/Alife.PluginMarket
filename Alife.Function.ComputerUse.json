@@ -12,10 +12,14 @@
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.FunctionCaller": "",
-    "Alife.Function.Vision": "",
-    "Alife.Function.Language.OpenAI": ">=5.0.3"
+    "Alife.Function.Vision": ""
   },
   "releases": {
+    "5.1.2": {
+      "date": "2026-12-28 13:21:53",
+      "note": "合并连续操作的截图反馈，按当前模型的图片输入能力返回画面，不再依赖 OpenAI 插件。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.ComputerUse/5.1.2.zip"
+    },
     "5.1.1": {
       "date": "2026-12-26 22:30:35",
       "note": "按当前角色的图片输入能力决定是否截屏和回传图片。请先升级客户端至 5.8.3，并同步更新 Language.OpenAI 和 Vision。",

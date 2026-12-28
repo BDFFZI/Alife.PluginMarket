@@ -12,9 +12,15 @@
   ],
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
-    "Alife.Function.FunctionCaller": ""
+    "Alife.Function.FunctionCaller": "",
+    "Alife.Function.Vision": ">=5.1.3"
   },
   "releases": {
+    "5.3.4": {
+      "date": "2026-12-28 13:21:53",
+      "note": "默认开启事件附带屏幕识别。亮屏时将识别结果与事件合并发送，息屏时只发文字提示。启动、重启和关闭事件不截图。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.SystemEvent/5.3.4.zip"
+    },
     "5.3.3": {
       "date": "2026-12-27 01:12:01",
       "note": "调整大幅操作事件的连续反向移动判定，过滤小幅移动和间隔过长的采样，更新角色启动提示。",

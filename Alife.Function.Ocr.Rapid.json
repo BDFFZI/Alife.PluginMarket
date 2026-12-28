@@ -25,6 +25,11 @@
     }
   },
   "releases": {
+    "5.0.2": {
+      "date": "2026-12-28 13:21:53",
+      "note": "多个角色共享文字识别模型，减少重复加载。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Ocr.Rapid/5.0.2.zip"
+    },
     "5.0.1": {
       "date": "2026-12-23 22:34:04",
       "note": "fix: 显示 OCR 模型下载进度。",
