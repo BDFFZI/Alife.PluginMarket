@@ -16,6 +16,11 @@
     "Alife.Function.Vision": ">=5.1.3"
   },
   "releases": {
+    "5.3.5": {
+      "date": "2026-12-28 16:13:04",
+      "note": "解锁返回只推送文字，亮屏锁定时不再自动截图。仅亮屏且已解锁时，阶梯唤醒、大幅操作和使用中周期唤醒可识别全屏。移除指针单段移动至少 200 像素的限制，保留速度、连续反向和冷却判定。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.SystemEvent/5.3.5.zip"
+    },
     "5.3.4": {
       "date": "2026-12-28 13:21:53",
       "note": "默认开启事件附带屏幕识别。亮屏时将识别结果与事件合并发送，息屏时只发文字提示。启动、重启和关闭事件不截图。",
