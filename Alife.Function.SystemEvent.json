@@ -16,6 +16,11 @@
     "Alife.Function.Vision": ">=5.1.3"
   },
   "releases": {
+    "5.3.6": {
+      "date": "2026-12-28 16:28:34",
+      "note": "恢复大幅操作事件的指针单段位移下限（至少 200 像素），减少小范围快速抚摸引起的误触。速度、连续反向和冷却条件保持不变，锁屏和解锁返回仍不自动截图。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.SystemEvent/5.3.6.zip"
+    },
     "5.3.5": {
       "date": "2026-12-28 16:13:04",
       "note": "解锁返回只推送文字，亮屏锁定时不再自动截图。仅亮屏且已解锁时，阶梯唤醒、大幅操作和使用中周期唤醒可识别全屏。移除指针单段移动至少 200 像素的限制，保留速度、连续反向和冷却判定。",
