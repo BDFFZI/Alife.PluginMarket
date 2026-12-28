@@ -60,6 +60,11 @@
    "date": "2026-12-25",
    "note": "Alife v5.8.1 全面兼容与赛博光学玻璃三色主题扩展：适配 v5.8.1 UIThemeSystem.SetTheme 明暗同步与新版 CharacterLoadingUI 启动弹窗精准屏蔽，唤醒浮层/模态窗开启时自动抬升壳体层级隔绝外部悬浮挂件；新增「赛博青 / 赛博黄 / 霓虹粉」三套无点阵光学玻璃主题、ALIFE 赛博故障解码字标与电台视觉；角色头像浮窗升级极简纤细线条微旋钮开关，唤醒进度浮层支持古典浪漫黑胶落针与赛博单直线激光扫头进度；彻底隔离 AntDesign 浅色全局字色污染并优化赛博与月光深多处对比度。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.8/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.9": {
+   "date": "2026-12-28",
+   "note": "全面接入 Alife v5.8.3 原生多类型文件预览与附件生态：零强依赖反射对接 UIUtility 与 ChatWindow（旧版自动兜底），支持图片 100%-800% 缩放拖拽、音视频原生播放、文本/代码预览及文件定位；新增聊天区文件与文件夹拖放上传、快捷选文件夹按钮，打通 AI ShowAttachment 附件卡片与对话/历史多模态富内容渲染，完整适配六套主题与对比度。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.9/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
