@@ -2,14 +2,15 @@
  "id": "1chuxin.TokenStats",
  "name": "Token用量看板",
  "author": "1chuxin",
- "description": "Token 用量统计看板：屏幕圆环挂件（点击切换范围、悬停看费用详情）+ 本地控制台详情页——KPI 卡迷你走势与环比（含首字延迟/输出速度）、Tokens/费用双口径堆叠趋势图（叠加缓存命中率曲线）、日→小时→5 分钟三层下钻、按渠道/角色/来源/模型维度分析与实体趋势三图、逐轮模型/来源/渠道/费用/首字/速度明细。费用按可配置价格规则实时计算（峰谷自动跟随法定节假日，holiday-cn 数据），并按币种（¥/积分）分桶统计，改价后全历史即时重定价；余额监测支持 auto/自定义/当前余额对表/每日重置/每日累计 五类源；内置 AI 查询函数 TokenStat/TokenUsage/TokenRecords。用量采集走官方 ITokenUser/TokenUsageContext 接口，思考/正文双轨计时（首思考块延迟、思考时长、输出速度按生成窗口=首token→末正文块计）。用量记录分角色与汇总双写持久化于 Storage/Tokenlog，旧版日志完全兼容，可按时间段精确清理，不修改客户端文件；激活时播放恩情满屏动画。模型无关。（5.0.0 起需要带官方 TokenStatistics 插件的新版客户端）",
+ "description": "Token 用量统计看板：屏幕圆环挂件（点击切换范围、悬停看费用详情）+ 本地控制台详情页——KPI 卡迷你走势与环比（含首字延迟/输出速度）、Tokens/费用双口径堆叠趋势图（叠加缓存命中率曲线）、日→小时→5 分钟三层下钻、按渠道/角色/来源/模型维度分析与实体趋势三图、逐轮模型/来源/渠道/费用/首字/速度明细。费用按可配置价格规则实时计算（峰谷自动跟随法定节假日，holiday-cn 数据），并按币种（¥/积分）分桶统计，改价后全历史即时重定价；余额监测支持 auto/自定义/当前余额对表/每日重置/每日累计 五类源；内置 AI 查询函数 TokenStat/TokenUsage/TokenRecords。用量采集走官方 ITokenUser/TokenUsageContext 接口，思考/正文双轨计时（首思考块延迟、思考时长、输出速度按生成窗口=首token→末正文块计）。用量记录分角色与汇总双写持久化于 Storage/Tokenlog，旧版日志完全兼容，可按时间段精确清理，不修改客户端文件；激活时播放恩情满屏动画。模型无关。（5.0.0 起需要带官方 TokenStatistics 插件的新版客户端；5.1.0 起挂件停靠官方对话工具扩展位，需要客户端 5.8+）",
  "tags": [
   "初心的小工具",
   "工具"
  ],
  "dependencies": {
   "Alife.Function.FunctionCaller": "",
-  "Alife.Function.TokenStatistics": ""
+  "Alife.Function.TokenStatistics": "",
+  "Alife.Function.ChatWindow": ">=5.2.0"
  },
  "environments": {
   "nuget": {
@@ -52,6 +53,11 @@
    "date": "2026-11-1",
    "note": "全量接入官方用量接口 ITokenUser/TokenUsageContext（用量与三轮消息原文由官方插件提供，不再依赖已移除的 ChatBot.TokenUsed）——需要带官方 TokenStatistics 插件的新版客户端；思考/正文双轨计时（首思考块延迟/思考时长独立统计，日志新增 tft/tt/tb/wd 字段）；输出速度口径修正（生成窗口=首token→末正文块，含思考、不含排队与首字等待，修复旧口径对思考模型严重偏高 3-27× 的问题，历史记录自动推导重算）；峰谷计价自动跟随法定节假日（holiday-cn，法定假日恒谷价、调休补班按工作日时段、无数据回退星期语义）；旧版日志 100% 兼容。",
    "file": "https://github.com/1chuxin/1chuxin-Alife.TokenStats/releases/download/v5.0.0/1chuxin.TokenStats.zip"
+  },
+  "5.1.0": {
+   "date": "2026-12-29",
+   "note": "挂件定位改用官方对话工具扩展位（ChatInputTool）：圆环停靠在对话输入工具栏最左侧（发送按钮同一行），详情卡改为向上展开，由工具栏排版、不再靠页面文本/类名找锚点——修复客户端 5.8+ 把『展开思考』开关收进「对话设置」弹层后挂件不显示的问题；停靠位可在「系统管理 → 扩展管理 → 对话工具」关闭，关闭后回退到『展开思考』开关 /「对话设置」按钮旁。需要客户端 5.8+（依赖 Alife.Function.ChatWindow ≥ 5.2.0），旧客户端请继续使用 5.0.0。",
+   "file": "https://github.com/1chuxin/1chuxin-Alife.TokenStats/releases/download/v5.1.0/1chuxin.TokenStats.zip"
   }
  }
 }
