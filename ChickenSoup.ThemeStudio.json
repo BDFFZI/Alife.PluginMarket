@@ -65,6 +65,11 @@
    "date": "2026-12-28",
    "note": "全面接入 Alife v5.8.3 原生多类型文件预览与附件生态：零强依赖反射对接 UIUtility 与 ChatWindow（旧版自动兜底），支持图片 100%-800% 缩放拖拽、音视频原生播放、文本/代码预览及文件定位；新增聊天区文件与文件夹拖放上传、快捷选文件夹按钮，打通 AI ShowAttachment 附件卡片与对话/历史多模态富内容渲染，完整适配六套主题与对比度。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.9/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.10": {
+   "date": "2026-12-29",
+   "note": "稳定性、并发性能与预览体验全面打磨：优化原生媒体/附件反射与消息级缓存及大文本截断预览（超 1.5MB 安全截断并支持 UTF-8/GB18030 自动降级）；修复流式消息与异步媒体水合竞态、richHtml 与附件共存及状态切换恢复、句子内本地路径不被误剥离、Esc 关闭预览弹窗不穿透关闭动态组件浮层；增强历史记录全量加载与并发编辑/删除防漂移校验，优化跨角色发送回滚、拖放/粘贴非图文件、镜像并发探测及插件热重载事件清理，并精简无用样式与代码。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.10/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
