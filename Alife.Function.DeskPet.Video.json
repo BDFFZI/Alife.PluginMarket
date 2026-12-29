@@ -18,6 +18,11 @@
     "Alife.Function.SystemEvent": ">=5.3.2"
   },
   "releases": {
+    "5.2.0": {
+      "date": "2026-12-29 21:57:56",
+      "note": "官方同名角色包会整包覆盖，包括本地改动和新增文件。自定义请先复制到不同名目录，同步修改清单 Name 并选用副本。更新后首次预览或激活时，缺少安装记录或官方包哈希变化会自动下载。支持独立表情和动作，更新纳西妲站姿与待机素材。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet.Video/5.2.0.zip"
+    },
     "5.1.2": {
       "date": "2026-12-28 13:21:53",
       "note": "优化多角色视频帧调度，更新真央与拉菲的动作和合演资源，增加六个在线角色包。",
