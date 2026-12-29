@@ -18,6 +18,16 @@
   ],
   "source": "",
   "releases": {
+    "5.8.4": {
+      "date": "2026-12-29",
+      "note": "适配客户端 5.8 语音接口：ISpeechModel 改为采样流输出（固定 SampleRate + GenerateSpeechAsync），对外（QQ 语音 / 预设试听 / 官方 SpeechService）直接提供 24kHz 单声道 PCM 采样流，复用句级缓存、云端长文本分段与并发名额；插件播放器内置首尾静音裁剪，不再依赖框架内部类。需要 Alife.Function.Speech >= 5.2.0。修复 BreezeBlue 音色列表接口改为公共音色库分页后，个人音色被误判“不存在”的问题：音色列表只拉取账号个人音色并自动翻页，breeze_engine 切换云端改用单条查询校验音色存在性；同时修复启动补齐误重复克隆、switch_voice 找不到云端音色、Breeze Radio 云端音色列表显示公共库音色的问题。",
+      "file": "https://github.com/1chuxin/Alife.Function.Speech.BreezeTTS/releases/download/v5.8.4/Alife.Function.Speech.BreezeTTS-5.8.4.zip",
+      "dependencies": {
+        "Alife.Function.Speech": ">=5.2.0",
+        "Alife.Function.FunctionCaller": ""
+      },
+      "environments": null
+    },
     "5.1.0": {
       "date": "2026-11-13",
       "note": "新增本地服务空闲自动关闭（默认 5 分钟，0 禁用）与按需启动，保护共享使用者和在途请求；新增 breeze_engine XML 标签切换 BreezeBlue API / 本地引擎，使用各端已选音色，本次角色运行持续生效。Breeze Radio 展示账户积分、Key 额度与结算状态；云端运行时每 60 秒监控账户积分，低于 20 时 Poke 提醒 AI，同一轮低积分不重复提醒。本地启动默认 --no-warmup，跳过启动预热，首次真实合成仍有 GPU 初始化等待。",
