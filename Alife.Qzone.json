@@ -15,6 +15,11 @@
     "Alife.Function.Vision": ""
   },
   "releases": {
+    "5.0.3": {
+      "date": "2026-12-31",
+      "note": "v5.0.3：适配 Alife v5.8.4 新 QChat 连接架构（QChatConnection.Active + 旧 oneBotClient 回退）；QChatService 热重载换订阅；名单/作息/定时任务/Cookie 定时器热配置；发送者/图片/URL-md5 缓存定期清理、QzoneState 硬上限、后台任务随销毁取消；v5.8.4 编译 0 error；Qzone 真值表 96/96（新/旧 QChat 桩各一轮）。",
+      "file": "https://github.com/AinaLife-ai/Alife.Qzone/releases/download/v5.0.3/Alife.Qzone_v5.0.3.zip"
+    },
     "5.0.2": {
       "date": "2026-11-01",
       "note": "适配 Alife v5.2.1 新语言模型 API：ChatStreamingAsync 从 Task<string> 改为 Task<ChatResult>，旧 response?.Trim() 报 CS0023。改为反射调用，兼容 Task<string>/Task<ChatResult>/同步/ValueTask，文本从 string 或 ChatResult.AIMessage 提取。真实编译 v5.2.1（0707f04）全量 0 error；真值表 92/92（K3/K4）。",
