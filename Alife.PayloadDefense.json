@@ -13,7 +13,7 @@
   "releases": {
     "5.0.13": {
       "date": "2026-12-31",
-      "note": "v5.0.13：适配 Alife v5.8.4 新 QChat 连接架构（QChatService 移除 oneBotClient，客户端在 QChatConnection.Active）；GetCurrentClient 优先新字段并保留旧字段回退，兼容 OneBotClient/QQ 官方机器人后端；QChatService 热重载/延迟连接自动换订阅；PromptEnabled 热配置；会话缓冲 1 小时无消息清理；v5.8.4 编译 0 error/0 warning；注入防御真值表 57/57；旧 QChat 真实事件/回填全过。",
+      "note": "v5.0.13：适配 Alife v5.8.4 新 QChat 连接架构（QChatService 移除 oneBotClient，客户端在 QChatConnection.Active）；GetCurrentClient 优先新字段并保留旧字段回退，兼容 OneBotClient/QQ 官方机器人后端；QChatService 热重载/延迟连接自动换订阅；PromptEnabled 热配置；会话缓冲 1 小时无消息清理；v5.8.4 编译 0 error/0 warning；注入防御真值表 58/58；旧 QChat 真实事件/回填全过。",
       "file": "https://github.com/AinaLife-ai/Alife.PayloadDefense/releases/download/v5.0.13/Alife.PayloadDefense_v5.0.13.zip"
     },
     "5.0.12": {
