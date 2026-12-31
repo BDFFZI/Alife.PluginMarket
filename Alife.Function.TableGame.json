@@ -17,6 +17,15 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.2.1": {
+      "date": "2026-12-31 21:07:40",
+      "note": "fix: 十种桌游统一使用「桌游中心」模块，修正角色入座和房间管理。老用户请在「角色设定」中重新勾选「桌游中心」，应用设定后激活角色。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.2.1.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": ""
+      },
+      "environments": {}
+    },
     "5.2.0": {
       "date": "2026-12-31 19:36:01",
       "note": "扩展围棋、五子棋、国际象棋、黑白棋、吹牛骰、飞行棋、麻将、虚拟筹码德州扑克等；优化原有斗地主、中国象棋和房间界面，修复退出参赛角色后的对局清理。",

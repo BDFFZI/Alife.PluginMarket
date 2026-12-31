@@ -24,6 +24,20 @@
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.1.1": {
+      "date": "2026-12-31 21:07:37",
+      "note": "fix: 角色设定中的「通用游戏陪玩」更名为「游戏陪玩」，与市场名称统一。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.GameCompanion/5.1.1.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.Auditory": "",
+        "Alife.Function.Speech": ">=5.1.0",
+        "Alife.Function.Vision": "",
+        "Alife.Function.MessageFilter": ""
+      },
+      "environments": {}
+    },
     "5.1.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 可从游戏配置市场获取游戏配置。",
