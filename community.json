@@ -1,4 +1,29 @@
 {
+  "Alife.Function.VirtualWorld": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/576"
+  },
+  "Alife.Function.Rendering": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/782"
+  },
+  "Alife.Function.Neighbor": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/781"
+  },
+  "Alife.Function.DeskPet.Video": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/758"
+  },
+  "Alife.Function.Assistant": {
+    "up": 0,
+    "down": 0,
+    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/780"
+  },
   "1chuxin.TokenStats": {
     "up": 0,
     "down": 0,
@@ -99,11 +124,6 @@
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/584"
   },
-  "Alife.Function.VirtualWorld": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/576"
-  },
   "Alife.Function.TableGame": {
     "up": 0,
     "down": 0,
@@ -158,11 +178,6 @@
     "up": 0,
     "down": 0,
     "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/759"
-  },
-  "Alife.Function.DeskPet.Video": {
-    "up": 0,
-    "down": 0,
-    "url": "https://github.com/BDFFZI/Alife.PluginMarket/discussions/758"
   },
   "Alife.Function.DeskPet.Live2D": {
     "up": 0,
