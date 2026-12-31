@@ -70,6 +70,11 @@
    "date": "2026-12-29",
    "note": "稳定性、并发性能与预览体验全面打磨：优化原生媒体/附件反射与消息级缓存及大文本截断预览（超 1.5MB 安全截断并支持 UTF-8/GB18030 自动降级）；修复流式消息与异步媒体水合竞态、richHtml 与附件共存及状态切换恢复、句子内本地路径不被误剥离、Esc 关闭预览弹窗不穿透关闭动态组件浮层；增强历史记录全量加载与并发编辑/删除防漂移校验，优化跨角色发送回滚、拖放/粘贴非图文件、镜像并发探测及插件热重载事件清理，并精简无用样式与代码。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.10/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.11": {
+   "date": "2026-12-31",
+   "note": "Token 用量悬浮圆环兼容修复：修复独立壳嵌套在 #app/.overlay-layer 内时，syncTokenStatsDock 误将主题工坊自身停靠锚点 #tsTokenStatsAnchor 与壳内「展开思考」标签静音隐藏导致 Token 用量小球消失的回归问题（改用 TreeWalker 精确跳过 #ts-shell-mount 子树并在进入时清理误挂标记）；同时适配 1chuxin.TokenStats v5.1.0，开启主题工坊时同步屏蔽壳外原生 #tstats-dock 避免圆环错位吸附，退出时自动还原。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.11/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
