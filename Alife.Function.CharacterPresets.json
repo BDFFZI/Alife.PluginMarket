@@ -18,6 +18,17 @@
     "Alife.Function.Speech.BertVITS2": ">=5.0.0"
   },
   "releases": {
+    "5.1.1": {
+      "date": "2026-12-31 19:36:01",
+      "note": "优化真央、拉菲人设描述与提示词。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.CharacterPresets/5.1.1.zip",
+      "dependencies": {
+        "Alife.Function.DeskPet.Video": ">=5.0.0",
+        "Alife.Function.Speech": ">=5.2.0",
+        "Alife.Function.Speech.BertVITS2": ">=5.0.0"
+      },
+      "environments": {}
+    },
     "5.1.0": {
       "date": "2026-12-28 13:21:53",
       "note": "增加 DeepSeek、GPT、Gemini、Claude、Qwen、纳西妲六个预设，更新真央与拉菲。选角时可预览待机动画、试听声线，按推荐插件配置新角色。",
@@ -33,5 +44,6 @@
       "note": "feat: 新增真央和拉菲，可预览声音并创建配套角色。",
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.CharacterPresets/5.0.0.zip"
     }
-  }
+  },
+  "environments": {}
 }

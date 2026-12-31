@@ -16,6 +16,16 @@
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.5.0": {
+      "date": "2026-12-31 19:36:01",
+      "note": "新增场景可见性接口（默认空实现）、身体范围及针对位置的动画接口。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet/5.5.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": ">=5.1.0",
+        "Alife.Function.MessageFilter": ""
+      },
+      "environments": {}
+    },
     "5.4.1": {
       "date": "2026-12-24 23:29:08",
       "note": "fix: 串行化字幕气泡显示与清理，新对话及中断时正确清空旧字幕，避免时长和状态竞态。",
@@ -276,5 +286,6 @@
         "Alife.Function.Speech": ">=5.1.0"
       }
     }
-  }
+  },
+  "environments": {}
 }

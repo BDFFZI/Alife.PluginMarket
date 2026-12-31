@@ -17,6 +17,15 @@
     "Alife.Function.FunctionCaller": ""
   },
   "releases": {
+    "5.2.0": {
+      "date": "2026-12-31 19:36:01",
+      "note": "扩展围棋、五子棋、国际象棋、黑白棋、吹牛骰、飞行棋、麻将、虚拟筹码德州扑克等；优化原有斗地主、中国象棋和房间界面，修复退出参赛角色后的对局清理。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.2.0.zip",
+      "dependencies": {
+        "Alife.Function.FunctionCaller": ""
+      },
+      "environments": {}
+    },
     "5.1.0": {
       "date": "2026-12-23 22:34:04",
       "note": "feat: 集成中国象棋和斗地主，可在统一大厅开局。请卸载旧版独立中国象棋、斗地主插件。",
@@ -34,5 +43,6 @@
       "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.TableGame/5.0.0.zip",
       "dependencies": {}
     }
-  }
+  },
+  "environments": {}
 }
