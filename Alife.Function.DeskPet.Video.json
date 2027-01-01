@@ -14,11 +14,31 @@
   "source": "https://github.com/BDFFZI/Alife",
   "dependencies": {
     "Alife.Function.DeskPet": ">=5.5.0",
-    "Alife.Function.Rendering": "",
+    "Alife.Function.Rendering": ">=5.0.1",
     "Alife.Function.Speech": ">=5.2.0",
     "Alife.Function.SystemEvent": ">=5.3.2"
   },
   "releases": {
+    "5.3.2": {
+      "date": "2027-01-01 20:49:27",
+      "note": "修复窄屏字幕重排异常、横屏大桌宠气泡越界和 Android Emoji 缺字的问题。请同时更新原生渲染至 5.0.1 或更高版本。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.DeskPet.Video/5.3.2.zip",
+      "dependencies": {
+        "Alife.Function.DeskPet": ">=5.5.0",
+        "Alife.Function.Rendering": ">=5.0.1",
+        "Alife.Function.Speech": ">=5.2.0",
+        "Alife.Function.SystemEvent": ">=5.3.2"
+      },
+      "environments": {
+        "nuget": {
+          "LibVpxFrameDecoder": ">=1.0.7",
+          "SkiaSharp": ">=3.119.1",
+          "NAudio": ">=2.3.0",
+          "SkiaSharp.NativeAssets.Win32": ">=3.119.1",
+          "SkiaSharp.NativeAssets.Android": ">=3.119.1"
+        }
+      }
+    },
     "5.3.1": {
       "date": "2027-01-01 20:07:39",
       "note": "修复部分 Android 设备启动视频桌宠时无法加载 libyuv、导致首帧解码失败的问题。",
