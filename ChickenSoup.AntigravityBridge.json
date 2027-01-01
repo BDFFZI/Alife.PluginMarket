@@ -1,0 +1,27 @@
+{
+  "id": "ChickenSoup.AntigravityBridge",
+  "name": "Antigravity 桥接",
+  "author": "ChickenSoup",
+  "description": "面向 Windows 版 Alife 的角色级 MCP 桥接与推理接管插件：通过可逆 Harmony 运行时钩子将桌宠、语音、溯忆、桌面感官与 XML 插件工具暴露为本地回环 MCP 服务，并支持按需接管原生推理至持久化 agy acp 长会话、单宿主多角色隔离、工作区自动初始化与按插件归属快照放行。【使用前必看】仅限 Windows；接管需本机已登录 Antigravity CLI；桥接授权不构成系统沙箱且本地端口无外网鉴权，严禁暴露至局域网/公网，请务必阅读 README 中的六项安全边界与外部账号合规风险说明。",
+  "tags": [
+    "MCP",
+    "桥接",
+    "Antigravity",
+    "工具",
+    "多角色"
+  ],
+  "platforms": [
+    "Windows"
+  ],
+  "source": "https://github.com/chickensoupwhite/Alife-AntigravityBridge",
+  "dependencies": {
+    "Alife.Function.FunctionCaller": ""
+  },
+  "releases": {
+    "1.2.0": {
+      "date": "2027-01-01",
+      "note": "v1.2.0 市场首发：适配并实测于 Windows 版 Alife v5.8.4。核心能力：(1) 随加载/卸载自动清理的 Lib.Harmony 运行时钩子，零底层程序集替换（请勿叠加历史框架补丁）；(2) 提供 6 个内建 MCP 工具（角色列表、人设/Live2D 信息、桌宠分句语音表现、前台窗口感官、事件收件箱、五级兼容性扫描）及本地记忆快照/录入/溯忆代理端点，并动态映射角色 XmlHandlerTable 工具；(3) 支持单宿主多角色共享 127.0.0.1:18766/mcp 端口并按 character 参数/URL/请求头隔离路由，支持开启时自动补齐缺失的 AGENTS.md、.alife-companion.json 与呼吸感规则（绝不自动覆盖已有文件）；(4) 可选开启「接管原生消息推理」接入持久化 agy acp 单一会话，打通主聊天窗、ThemeStudio、主人 QQ 私聊（可配防抖合并）与主动事件增强版/QQ 空间定时任务提醒；(5) 内置可视化控制台，可穿透第三方 TTS 拦截器还原真实插件归属，支持整插件授权快照放行、逐项放行/撤销、恢复默认与插件升级新增工具「待确认」拦截。\n【安全边界与风险提示】1. 桥接默认屏蔽 Execute/RunCommand/KillProcess/Write/Edit 等高危 XML 工具与内部核心组，但桥接授权不构成系统沙箱，无法限制外部 agy CLI 自身的工作区读写或命令执行权限，请绑定独立隔离工作区并谨慎放行写文件/跑命令/访问外网的插件工具；2. QQ 群聊汇入默认关闭，即使开启群聊轮次也强制锁定仅允许群聊回复与记忆查询类安全白名单并拒绝任何执行/读写操作（单次授权不延续），仍请防范群聊提示词注入；3. 接管模式依赖调用本机已登录的 Antigravity CLI，请仅用于正常个人交互与合理频次使用，避免高频并发或自动化刷量导致限流或账号风控；4. 本地 127.0.0.1 回环端口无远程鉴权，严禁端口转发或暴露至公网；5. 工具放行按插件 ID 与名称匹配，无法静态审计升级后内部逻辑变化，插件更新后请复查权限。",
+      "file": "https://github.com/chickensoupwhite/Alife-AntigravityBridge/releases/download/v1.2.0/ChickenSoup.AntigravityBridge.zip"
+    }
+  }
+}
