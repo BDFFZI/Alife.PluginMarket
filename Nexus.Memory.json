@@ -36,6 +36,11 @@
       "date": "2027-01-01 19:15:00",
       "note": "官方 5.8.6 兼容修复版（基于 5.53.0 老版存档）：ChatStreamingAsync 改用新版签名与 result.AIMessage，修复新客户端编译失败；已用官方 5.8.6 程序集真编译 0 错误，隐私 0 命中。",
       "file": "https://github.com/presents0721/presents.Nexus.Memory/releases/download/Nexus.Memory-v5.53.1/Nexus.Memory-5.53.1.zip"
+    },
+    "5.90.5": {
+      "date": "2027-01-01 22:50:00",
+      "note": "老版提示词优化：把较新版 v152 的萃取/巩固提示词写作要求同步回来——用角色自己的口吻写 1~2 段自然记忆，不分节不列点、不写分析腔，至少保留一个具体动作/场景或原话，保留不确定语气与时态，变化写清先后；summary/facts/entities 与 facts 四列格式不变。含官方 5.8.6 兼容修复；顺带把私人称呼中性化、清掉示例群号，隐私复扫 0 命中，官方 5.8.6 程序集真编译 0 错误。",
+      "file": "https://github.com/presents0721/presents.Nexus.Memory/releases/download/Nexus.Memory-v5.90.5/Nexus.Memory-5.90.5.zip"
     }
   }
 }
