@@ -2,7 +2,7 @@
  "id": "ChickenSoup.ThemeStudio",
  "name": "主题工坊",
  "author": "ChickenSoup",
- "description": "为 Alife 打造的独立前端壳插件：集「玫瑰浅 / 月光深 / 清白」与「赛博青 / 赛博黄 / 霓虹粉」光学玻璃共六套主题、极简微旋钮开关、黑胶唱机与赛博电台、ALIFE 故障解码动效及全量原生功能于一体，支持随时一键无损切回原生界面。",
+ "description": "为 Alife 打造的独立前端壳插件：集「玫瑰浅 / 月光深 / 清白」与「赛博青 / 赛博黄 / 霓虹粉」光学玻璃共六套主题、全局热键同皮肤快捷悬浮对话窗、极简微旋钮开关、黑胶唱机与赛博电台、ALIFE 故障解码动效及全量原生功能于一体，支持随时一键无损切回原生界面。",
  "tags": [
   "UI",
   "主题",
@@ -75,6 +75,11 @@
    "date": "2026-12-31",
    "note": "Token 用量悬浮圆环兼容修复：修复独立壳嵌套在 #app/.overlay-layer 内时，syncTokenStatsDock 误将主题工坊自身停靠锚点 #tsTokenStatsAnchor 与壳内「展开思考」标签静音隐藏导致 Token 用量小球消失的回归问题（改用 TreeWalker 精确跳过 #ts-shell-mount 子树并在进入时清理误挂标记）；同时适配 1chuxin.TokenStats v5.1.0，开启主题工坊时同步屏蔽壳外原生 #tstats-dock 避免圆环错位吸附，退出时自动还原。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.11/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.12": {
+   "date": "2027-01-01",
+   "note": "同皮肤极简快捷悬浮对话窗（Alt+Space 全局热键）：新增独立快捷悬浮对话窗服务（GlobalHotkeyService + QuickOverlayService + quick-chat.html），支持鼠标当前显示器工作区智能锚定呼出、实时跟随主题工坊全部六套主题与减弱动效设置、顶部置顶锁、左栏多角色快切与「展开到主窗」跳转、Esc 零销毁隐藏秒开、60ms 节拍流式对话同步及中文输入法 IME 安全提交；系统配置页提供开关、快捷键自定义校验与一键呼出测试；同时修复透明 WebView2 宿主在非 UI 线程反射刷新与窗口释放时触发 TargetInvocationException 的跨线程问题。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.12/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
