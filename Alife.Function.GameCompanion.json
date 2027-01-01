@@ -24,6 +24,20 @@
     "Alife.Function.MessageFilter": ""
   },
   "releases": {
+    "5.1.2": {
+      "date": "2027-01-01 09:07:15",
+      "note": "fix: 修复采样区域跨分辨率适配，复用同帧同区域 OCR 结果，减少取色分配；采样取消与退出正确衔接，未启用语音时允许文字评论。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.GameCompanion/5.1.2.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.Auditory": "",
+        "Alife.Function.Speech": ">=5.1.0",
+        "Alife.Function.Vision": "",
+        "Alife.Function.MessageFilter": ""
+      },
+      "environments": {}
+    },
     "5.1.1": {
       "date": "2026-12-31 21:07:37",
       "note": "fix: 角色设定中的「通用游戏陪玩」更名为「游戏陪玩」，与市场名称统一。",

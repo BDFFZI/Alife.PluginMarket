@@ -24,6 +24,18 @@
     }
   },
   "releases": {
+    "5.4.0": {
+      "date": "2027-01-01 09:07:15",
+      "note": "feat: 新增亮屏自动开麦，可在听觉设置中关闭；熄屏不强制关麦。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Auditory/5.4.0.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": "",
+        "Alife.Function.FunctionCaller": "",
+        "Alife.Function.MessageFilter": "",
+        "Alife.Function.Speech": ">=5.2.0",
+        "Alife.Function.SystemEvent": ">=5.3.2"
+      }
+    },
     "5.3.2": {
       "date": "2026-12-27 01:12:01",
       "note": "Android 麦克风录音改用系统回声消除和降噪，调整录音资源释放与系统音频采集。麦克风识别默认空闲关闭时间延长至 180 秒。",

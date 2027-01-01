@@ -25,6 +25,23 @@
     }
   },
   "releases": {
+    "5.0.3": {
+      "date": "2027-01-01 09:07:15",
+      "note": "fix: 更新 RapidOcrNet 至 4.2.0，关闭 ONNX Runtime 推理线程空转，降低连续识图的 CPU 开销。",
+      "file": "https://github.com/BDFFZI/Alife.OfficialPluginStorage/raw/refs/heads/main/Alife.Function.Ocr.Rapid/5.0.3.zip",
+      "dependencies": {
+        "Alife.Function.AIModelUtility": ">=5.2.0",
+        "Alife.Function.Vision": ""
+      },
+      "environments": {
+        "nuget": {
+          "RapidOcrNet": ">=4.2.0",
+          "Microsoft.ML.OnnxRuntime.Managed": ">=1.29.0",
+          "SkiaSharp.NativeAssets.Win32": ">=3.119.1",
+          "SkiaSharp.NativeAssets.Android": ">=3.119.1"
+        }
+      }
+    },
     "5.0.2": {
       "date": "2026-12-28 13:21:53",
       "note": "多个角色共享文字识别模型，减少重复加载。",
