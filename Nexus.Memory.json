@@ -19,12 +19,12 @@
   "releases": {
     "5.53.0": {
       "date": "2026-12-15",
-      "note": "老版本存档 5.53.0：六层记忆穹顶（L0 原声/L1 萃取/L2 织卷/L3 沉淀/L4 铭刻/L5 心核）、本地词频+关系星图回溯、自发联想与浮现调度、可视化面板。已清理本机隐私（QQ号示例/角色代词/绝对路径/token/key 0 命中）。",
+      "note": "老版本存档 5.53.0：六层记忆穹顶（L0 原声/L1 萃取/L2 织卷/L3 沉淀/L4 铭刻/L5 心核）、本地词频+关系星图回溯、自发联想与浮现调度、可视化面板。已清理本机隐私（QQ号示例/角色代词/绝对路径/token/key 0 命中）。 2027-01-01 修复：ChatStreamingAsync 改用新版签名与 result.AIMessage，适配新客户端编译。",
       "file": "https://github.com/presents0721/presents.Nexus.Memory/releases/download/Nexus.Memory-v5.53.0/Nexus.Memory-5.53.0.zip"
     },
     "5.90.3": {
       "date": "2026-12-18",
-      "note": "较新版本存档 5.90.3：新增梦境审计、证据缺口、整合巩固、无头模式、同步与状态合并、留存策略等模块；已清理本机隐私（QQ号/角色名/绝对路径/token/key 0 命中），并把 7 处 Observe 回执改为官方 Interactor.Poke，可直接装到官方 Alife 上。",
+      "note": "较新版本存档 5.90.3：新增梦境审计、证据缺口、整合巩固、无头模式、同步与状态合并、留存策略等模块；已清理本机隐私（QQ号/角色名/绝对路径/token/key 0 命中），并把 7 处 Observe 回执改为官方 Interactor.Poke，可直接装到官方 Alife 上。 2027-01-01 修复：官方 5.8.6 客户端没有自定义 ChatHistoryRewritten 事件，改为官方 ChatHistoryEdited，解决第三方安装报「插件已下载，但未能加载」。",
       "file": "https://github.com/presents0721/presents.Nexus.Memory/releases/download/Nexus.Memory-v5.90.3/Nexus.Memory-5.90.3.zip"
     }
   }
