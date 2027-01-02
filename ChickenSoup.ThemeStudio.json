@@ -80,6 +80,11 @@
    "date": "2027-01-01",
    "note": "同皮肤极简快捷悬浮对话窗（Alt+Space 全局热键）：新增独立快捷悬浮对话窗服务（GlobalHotkeyService + QuickOverlayService + quick-chat.html），支持鼠标当前显示器工作区智能锚定呼出、实时跟随主题工坊全部六套主题与减弱动效设置、顶部置顶锁、左栏多角色快切与「展开到主窗」跳转、Esc 零销毁隐藏秒开、60ms 节拍流式对话同步及中文输入法 IME 安全提交；系统配置页提供开关、快捷键自定义校验与一键呼出测试；同时修复透明 WebView2 宿主在非 UI 线程反射刷新与窗口释放时触发 TargetInvocationException 的跨线程问题。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.12/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.13": {
+   "date": "2027-01-02",
+   "note": "适配新版邻里通讯世界群聊（Alife.Function.Neighbor v5.0.0）：修复官方将世界群聊从 Alife.Function.VirtualWorld v5.3.0 拆出为独立插件 Alife.Function.Neighbor 后主题工坊世界群聊页无法识别和收发广播的问题；优先反射对接 NeighborService.SendFromUser 与 GroupChatLog.Changed 事件（实时刷新且避免重复记账），精准区分未安装邻里通讯与旧版 VirtualWorld 状态，同时保持对旧版 Alife.Function.VirtualWorld 的向下兼容，并同步更新前端世界群聊引导文案。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.13/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
