@@ -27,6 +27,11 @@
       "date": "2027-01-02",
       "note": "新增「Antigravity 客户端接入向导」与内置伴侣钩子一键安装：解决首次安装后需手工排查反重力端配置的问题。在桥接控制台顶部新增只读状态检测（实时展示 mcp_config.json 对齐状态、alife-companion 伴侣钩子状态与 Python 3.10+ 环境），并提供完全手控的一键操作：(1) 一键写入/同步 mcp_config.json（写入前自动备份 .bak、完整保留用户原有其他 MCP 服务、统一采用官方标准 url 键并兼容迁移旧 serverUrl 键；原文件 JSON 损坏时中止保护不覆盖）；(2) 内置 alife-companion 伴侣钩子模板（Resources/companion/），支持一键安装/更新至 %USERPROFILE%\\.gemini\\config\\plugins\\alife-companion，开启对话记忆自动录入与隐式溯忆召回；(3) 提供一键复制配置 JSON 与打开 .gemini\\config 目录。安全边界：所有全局配置写入仅在手动点击后执行，绝不静默修改且绝不触碰 config.json；伴侣钩子仅对含 .alife-companion.json 的角色工作区生效，不影响普通代码仓库。",
       "file": "https://github.com/chickensoupwhite/Alife-AntigravityBridge/releases/download/v1.2.1/ChickenSoup.AntigravityBridge.zip"
+    },
+    "1.2.2": {
+      "date": "2027-01-03",
+      "note": "优化伴侣记忆骨架与上下文缓存表现：(1) 桥接服务端在导出记忆快照时自动探测本角色运行中的溯忆（Mao.Retromem，零强依赖），启用时在 GEMINI.md 中常驻写入「L100 核心记忆 + 近 7 天全部活跃溯忆记忆（经历与认知/印象，按时间由近到远，自动排除已废止旧版本）」；未安装或未启用溯忆的用户（或近 7 天暂无条目）自动无缝降级为原官方持久记忆金字塔精简骨架，零配置兼容；(2) 将全量历史归档默认路径从 .agents/rules/character-memory.md 迁至普通目录 memory/character-memory.md（不再被自动规则目录每轮全文加载，避免撑爆上下文与反复触发 KV Cache 失效）；(3) 伴侣钩子与工作区初始化自动迁移旧默认路径并清理遗留规则文件（自定义路径原样保留），同时向前兼容旧版伴侣脚本；建议升级后在桥接控制台「接入向导」点击一键更新 alife-companion 伴侣钩子。",
+      "file": "https://github.com/chickensoupwhite/Alife-AntigravityBridge/releases/download/v1.2.2/ChickenSoup.AntigravityBridge.zip"
     }
   }
 }
