@@ -90,6 +90,11 @@
    "date": "2027-01-02",
    "note": "全面对齐 Alife v5.8.6 新客户端接口与主题令牌：(1) 挂载 SettingsItem 与 CharacterCreationOption 官方扩展位，系统配置页支持直达系统扩展设置，新建角色支持预设角色等创建扩展（复用 ClientDataStore.CreateCharacterAsync 完整创建事务与失败回滚，旧宿主自动降级简易创建）；(2) 对齐 v5.8.6 配置保存行为，角色模块抽屉与动态编辑器点击「保存到全局」时明确提示并自动取消仅当前角色的独立覆盖，不触碰其他角色；(3) 补全全部 65 个新版 alife-theme.css 语义令牌映射，并修正工坊开启时原生弹窗与抽屉的 color-scheme 选择器作用域，保障六套主题嵌套官方及第三方插件 UI 零串色、高对比度；(4) 适配 UIThemeSystem 8 套多主题接口，支持系统配置页直选原生主题，切换主题工坊时同极性保留用户原选原生主题、跨极性临时切换并在退出时无损还原，向下兼容旧版 IsDark/SetDark。",
    "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.14/ChickenSoup.ThemeStudio.zip"
+  },
+  "1.0.15": {
+   "date": "2027-01-02",
+   "note": "修复打开「预设角色」等角色创建扩展弹窗时关闭后残留僵尸遮罩卡死的问题（改为原生无外壳直挂渲染）；补充角色创建失败 Toast 提示与深色主题下弹窗输入框样式适配。",
+   "file": "https://github.com/chickensoupwhite/Alife-ThemeStudio/releases/download/v1.0.15/ChickenSoup.ThemeStudio.zip"
   }
  }
 }
